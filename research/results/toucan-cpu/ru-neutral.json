@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-neutral",
+  "case": {
+    "id": "ru-neutral",
+    "mode": "text",
+    "input": "Мама мыла раму.",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "property": "Нейтральное высказывание, безударная редукция."
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "toucan",
+  "model": {
+    "repo": "Flux9665/ToucanTTS",
+    "weights_revision": "e0afe0ef703d2178dd7dc74ec298693ddb10e720",
+    "code_revision": "3cc2094d9c7123336eda7e299ac0bc90319ca9ff",
+    "weights_sha256": {
+      "ToucanTTS.pt": "b36d5d79669ef2b36b1edbf6196132ba95c9e6b03c799d679191e259fe561a59",
+      "Vocoder.pt": "3f4fa1ea04b2f723cdf4b7fed3ccc73b07fd8dd84723f1e8bc7dee80094ffdbf"
+    },
+    "voice": "default_emb",
+    "language": "rus",
+    "espeak_version": [
+      1,
+      52,
+      0
+    ],
+    "sample_rate": 24000,
+    "prosody_creativity": 0.1
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "Мама мыла раму.",
+      "encoding": {
+        "g2p": "espeak-ng + Toucan postprocess",
+        "raw_g2p": "mˈɑma mˈyɭa rˈɑmu.",
+        "model_phones": "~mˈɑma mˈyɭa rˈɑmu.~#"
+      },
+      "internal": {
+        "duration_frames": [
+          1,
+          5,
+          6,
+          5,
+          5,
+          0,
+          6,
+          5,
+          6,
+          5,
+          0,
+          7,
+          6,
+          5,
+          5,
+          11,
+          2,
+          1
+        ],
+        "pitch_model_units": [
+          1.0031579732894897,
+          1.0031579732894897,
+          1.091511607170105,
+          1.1190105676651,
+          1.112966775894165,
+          0.001834995113313198,
+          1.0701568126678467,
+          1.0831947326660156,
+          1.0439403057098389,
+          1.0021017789840698,
+          0.0019711735658347607,
+          0.9484532475471497,
+          0.9062550067901611,
+          0.8764269351959229,
+          0.8601998090744019,
+          0.8653436899185181,
+          0.8653436899185181,
+          0.8653436899185181
+        ],
+        "energy_model_units": [
+          1.19133722782135,
+          1.19133722782135,
+          1.5811927318572998,
+          1.4926155805587769,
+          1.3765628337860107,
+          -0.006324076093733311,
+          1.4958934783935547,
+          1.5873496532440186,
+          1.305860161781311,
+          1.2364740371704102,
+          -0.006719502154737711,
+          0.857729434967041,
+          0.9574424028396606,
+          0.8703628182411194,
+          0.6615721583366394,
+          0.08485995978116989,
+          0.08485995978116989,
+          0.08485995978116989
+        ],
+        "requested_curves": {},
+        "frame_samples": 384,
+        "selected_rows": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "samples": 31104
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-neutral.wav",
+  "wav_sha256": "5e0a337836794c6027480e974d2d02fef0edbc2c99bfdeacabdbfd0b402d8442",
+  "metrics": {
+    "samples": 31104,
+    "duration_seconds": 1.296,
+    "rms_dbfs": -17.615962781390905,
+    "peak_dbfs": -3.4080527530510256,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 230.60425870029974,
+      "p10_hz": 188.56044960566393,
+      "p90_hz": 293.9233223054389,
+      "voiced_frames": 105,
+      "total_frames": 125
+    },
+    "low_level_threshold_dbfs": -51.73349229055522,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "model_frame_window": {
+      "start_seconds": 0.016,
+      "end_seconds": 1.072,
+      "f0": {
+        "median_hz": 230.60425870029974,
+        "p10_hz": 188.56044960566393,
+        "p90_hz": 293.9233223054389,
+        "voiced_frames": 105,
+        "total_frames": 105
+      },
+      "rms_dbfs": -16.727749143370485
+    }
+  },
+  "timings": {
+    "prepare_seconds": 0.0012212999972689431,
+    "inference_seconds": 3.2285993000004964,
+    "analysis_seconds": 0.004490999999688938,
+    "case_seconds": 3.2414211999966938,
+    "rtf": 2.49120316358063
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 1323782144,
+    "process_peak_working_set_bytes": 1347526656,
+    "torch_peak_allocated_bytes": null,
+    "torch_peak_reserved_bytes": null
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "case": {
+    "id": "ru-long-sentence",
+    "mode": "text",
+    "input": "Город спешил на работу, а мне казалось, что после дождя у него появилось немного лишнего времени.",
+    "title": "Длинное предложение",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-long-sentence.wav",
+  "wav_sha256": "2a89c040a1b2f418c1a2b0a624a31147f172d7df40d9da0ac6e693ab180c6f0c",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 20.518151100000978,
+    "rtf": 2.7479666651787023
+  },
+  "metrics": {
+    "samples": 179200,
+    "duration_seconds": 7.466666666666667,
+    "rms_dbfs": -20.583886479048683,
+    "peak_dbfs": -3.9721251427077293,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 226.45310385125737,
+      "p10_hz": 206.72764083849057,
+      "p90_hz": 257.0895643859609,
+      "voiced_frames": 476,
+      "total_frames": 742
+    },
+    "low_level_threshold_dbfs": -49.31803034268188,
+    "pause_duration_seconds": 0.7700000000000005,
+    "pauses": [
+      {
+        "start_seconds": 2.04,
+        "end_seconds": 2.41
+      },
+      {
+        "start_seconds": 3.36,
+        "end_seconds": 3.65
+      },
+      {
+        "start_seconds": 3.88,
+        "end_seconds": 3.99
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "accentuated_text": "Г+ород спеш+ил на раб+оту, а мн+е каз+алось, что п+осле дожд+я у нег+о появ+илось немн+ого л+ишнего вр+емени.",
+    "accentuated_reference": "Прич+иной деб+атов ст+али разногл+асия.",
+    "nfe_step": 48
+  },
+  "resources": {
+    "process_rss_bytes": 6081339392,
+    "process_peak_working_set_bytes": 6084399104,
+    "torch_peak_allocated_bytes": 1527735808,
+    "torch_peak_reserved_bytes": 1570766848
+  }
+}

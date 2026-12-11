@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "artifact": "ipa-theta",
+  "case": {
+    "id": "ipa-theta",
+    "mode": "ipa",
+    "input": "[θ]",
+    "expected": "Глухой зубной фрикатив [θ]",
+    "property": "Изолированный фрикатив.",
+    "ipa_role": "isolated",
+    "targets": [
+      "θ"
+    ]
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[θ]",
+      "encoding": {
+        "ipa_nfd": "θ",
+        "notation": "narrow",
+        "changed_encodings": [],
+        "model_phones": "θ",
+        "token_ids": [
+          0,
+          119,
+          0
+        ],
+        "voice_row": 0
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          9,
+          6,
+          2
+        ]
+      },
+      "samples": 10200
+    }
+  ],
+  "status": "ok",
+  "wav": "ipa-theta.wav",
+  "wav_sha256": "d2abc6cb5465f9028bd92834b1b01d1eb7309f158f6ca983e6962b9563eaddd8",
+  "metrics": {
+    "samples": 10200,
+    "duration_seconds": 0.425,
+    "rms_dbfs": -48.448763017540614,
+    "peak_dbfs": -33.387598059830495,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 226.09002601553553,
+      "p10_hz": 188.6867598043139,
+      "p90_hz": 244.6915467929397,
+      "voiced_frames": 18,
+      "total_frames": 38
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 8.949999755714089e-05,
+    "inference_seconds": 0.0879614000004949,
+    "analysis_seconds": 0.0019114999995508697,
+    "case_seconds": 0.09588950000033947,
+    "rtf": 0.2069680000011645
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3390636032,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 652688896,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

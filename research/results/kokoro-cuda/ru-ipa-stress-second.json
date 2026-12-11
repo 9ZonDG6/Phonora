@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-ipa-stress-second",
+  "case": {
+    "id": "ru-ipa-stress-second",
+    "mode": "ipa",
+    "input": "[mʊˈka]",
+    "expected": "мука́, ударение на последнем слоге",
+    "property": "Второй вариант ручного произношения омографа."
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[mʊˈka]",
+      "encoding": {
+        "ipa_nfd": "mʊˈka",
+        "notation": "narrow",
+        "changed_encodings": [],
+        "model_phones": "mʊˈka",
+        "token_ids": [
+          0,
+          55,
+          135,
+          156,
+          53,
+          43,
+          0
+        ],
+        "voice_row": 4
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          20,
+          5,
+          4,
+          4,
+          4,
+          17,
+          5
+        ]
+      },
+      "samples": 35400
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-ipa-stress-second.wav",
+  "wav_sha256": "3f6263f92fe1947dd2db446a41b1d9b6085232922e2c5bdb27ff8a116c54cbe3",
+  "metrics": {
+    "samples": 35400,
+    "duration_seconds": 1.475,
+    "rms_dbfs": -35.46098275291996,
+    "peak_dbfs": -19.46137743792357,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 259.52697660322303,
+      "p10_hz": 222.5234158000956,
+      "p90_hz": 299.4639287967127,
+      "voiced_frames": 56,
+      "total_frames": 143
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 0.00010789999942062423,
+    "inference_seconds": 0.09986190000199713,
+    "analysis_seconds": 0.0036997999995946884,
+    "case_seconds": 0.11022849999790196,
+    "rtf": 0.06770298305220143
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3386257408,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 662420480,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

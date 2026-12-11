@@ -1,0 +1,54 @@
+{
+  "case": {
+    "id": "ru-emotion",
+    "mode": "text",
+    "input": "Неужели получилось? Я так долго этого ждал!",
+    "expected": "Неуже́ли получи́лось? Я так до́лго э́того ждал!",
+    "title": "Эмоциональная реплика"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-emotion.wav",
+  "wav_sha256": "b3dae0f052d26ae0245ccdaa4229145ccd846b4ceb21e93c5ef5952e9f02558c",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 11.822502399998484,
+    "rtf": 3.55243461538416
+  },
+  "metrics": {
+    "samples": 79872,
+    "duration_seconds": 3.328,
+    "rms_dbfs": -19.94175697094852,
+    "peak_dbfs": -3.564449368738607,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 229.31257604598426,
+      "p10_hz": 205.09835429309763,
+      "p90_hz": 265.98258261112534,
+      "voiced_frames": 187,
+      "total_frames": 328
+    },
+    "low_level_threshold_dbfs": -50.74928117710019,
+    "pause_duration_seconds": 0.56,
+    "pauses": [
+      {
+        "start_seconds": 1.65,
+        "end_seconds": 2.21
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "accentuated_text": "Неуж+ели получ+илось? Я т+ак д+олго +этого жд+ал!",
+    "accentuated_reference": "Прич+иной деб+атов ст+али разногл+асия.",
+    "nfe_step": 48
+  },
+  "resources": {
+    "process_rss_bytes": 6083784704,
+    "process_peak_working_set_bytes": 6084399104,
+    "torch_peak_allocated_bytes": 1488798720,
+    "torch_peak_reserved_bytes": 1570766848
+  }
+}

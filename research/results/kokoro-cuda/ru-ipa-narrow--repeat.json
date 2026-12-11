@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-ipa-narrow--repeat",
+  "case": {
+    "id": "ru-ipa-narrow",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "property": "Узкая транскрипция и локальное управление словом «мыла».",
+    "control_probe": true,
+    "local_span": [
+      5,
+      9
+    ],
+    "ipa_role": "context",
+    "targets": [
+      "ɨ",
+      "ə",
+      "ʊ",
+      "ˈ"
+    ]
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[ˈmamə ˈmɨlə ˈramʊ]",
+      "encoding": {
+        "ipa_nfd": "ˈmamə ˈmɨlə ˈramʊ",
+        "notation": "narrow",
+        "changed_encodings": [],
+        "model_phones": "ˈmamə ˈmɨlə ˈramʊ",
+        "token_ids": [
+          0,
+          156,
+          55,
+          43,
+          55,
+          83,
+          16,
+          156,
+          55,
+          101,
+          54,
+          83,
+          16,
+          156,
+          60,
+          43,
+          55,
+          135,
+          0
+        ],
+        "voice_row": 16
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          17,
+          3,
+          3,
+          4,
+          3,
+          5,
+          4,
+          3,
+          3,
+          4,
+          3,
+          3,
+          3,
+          2,
+          3,
+          4,
+          4,
+          14,
+          10
+        ]
+      },
+      "samples": 57000
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-ipa-narrow--repeat.wav",
+  "wav_sha256": "adc3ecf62e61df3fa5e8db335cee94651cf26b91ca7df3f9f4616083e3b05b30",
+  "metrics": {
+    "samples": 57000,
+    "duration_seconds": 2.375,
+    "rms_dbfs": -31.14606610700973,
+    "peak_dbfs": -16.777027645972936,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 267.1555334618099,
+      "p10_hz": 224.44870585395967,
+      "p90_hz": 302.87422768242646,
+      "voiced_frames": 131,
+      "total_frames": 233
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 0.000139899999339832,
+    "inference_seconds": 0.09520659999907366,
+    "analysis_seconds": 0.0050265999998373445,
+    "case_seconds": 0.1067905999989307,
+    "rtf": 0.04008698947329417
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3371323392,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 626606080,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

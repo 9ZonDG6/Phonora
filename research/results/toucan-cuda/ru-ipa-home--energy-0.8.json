@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-ipa-home--energy-0.8",
+  "case": {
+    "id": "ru-ipa-home",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈdomə]",
+    "expected": "[ˈmamə ˈdomə]",
+    "property": "Вторая контрольная фраза, иное соседство звуков.",
+    "control_probe": true
+  },
+  "seed": 42,
+  "control": {
+    "kind": "energy",
+    "factor": 0.8,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "toucan",
+  "model": {
+    "repo": "Flux9665/ToucanTTS",
+    "weights_revision": "e0afe0ef703d2178dd7dc74ec298693ddb10e720",
+    "code_revision": "3cc2094d9c7123336eda7e299ac0bc90319ca9ff",
+    "weights_sha256": {
+      "ToucanTTS.pt": "b36d5d79669ef2b36b1edbf6196132ba95c9e6b03c799d679191e259fe561a59",
+      "Vocoder.pt": "3f4fa1ea04b2f723cdf4b7fed3ccc73b07fd8dd84723f1e8bc7dee80094ffdbf"
+    },
+    "voice": "default_emb",
+    "language": "rus",
+    "espeak_version": [
+      1,
+      52,
+      0
+    ],
+    "sample_rate": 24000,
+    "prosody_creativity": 0.1
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[ˈmamə ˈdomə]",
+      "encoding": {
+        "ipa_nfd": "ˈmamə ˈdomə",
+        "notation": "narrow",
+        "symbols": [
+          "~",
+          "ˈm",
+          "a",
+          "m",
+          "ə",
+          " ",
+          "ˈd",
+          "o",
+          "m",
+          "ə",
+          "~",
+          "#"
+        ],
+        "element_to_row": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_encodings": []
+      },
+      "internal": {
+        "duration_frames": [
+          1,
+          5,
+          5,
+          5,
+          5,
+          0,
+          6,
+          7,
+          5,
+          5,
+          16,
+          2
+        ],
+        "pitch_model_units": [
+          1.017755389213562,
+          1.017755389213562,
+          1.0498954057693481,
+          1.0659350156784058,
+          1.0698174238204956,
+          0.005019240081310272,
+          0.9893476963043213,
+          0.9869219660758972,
+          0.9494078755378723,
+          0.9365928769111633,
+          0.9365928769111633,
+          0.9365928769111633
+        ],
+        "energy_model_units": [
+          0.8783937692642212,
+          0.8783937692642212,
+          1.2279884815216064,
+          1.2799699306488037,
+          1.222829818725586,
+          -0.007195372134447098,
+          0.6128202676773071,
+          1.0733416080474854,
+          0.9518741965293884,
+          0.7648343443870544,
+          0.7648343443870544,
+          0.7648343443870544
+        ],
+        "requested_curves": {
+          "duration": [
+            1,
+            5,
+            5,
+            5,
+            5,
+            0,
+            6,
+            7,
+            5,
+            5,
+            16,
+            2
+          ],
+          "pitch": [
+            1.017755389213562,
+            1.017755389213562,
+            1.0498954057693481,
+            1.0659350156784058,
+            1.0698174238204956,
+            0.005019240081310272,
+            0.9893476963043213,
+            0.9869219660758972,
+            0.9494078755378723,
+            0.9365928769111633,
+            0.9365928769111633,
+            0.9365928769111633
+          ],
+          "energy": [
+            1.097992181777954,
+            0.8783937692642212,
+            1.2279884815216064,
+            1.2799699306488037,
+            1.222829818725586,
+            -0.007195372134447098,
+            0.6128202676773071,
+            1.0733416080474854,
+            0.9518741965293884,
+            0.7648343443870544,
+            0.9560428857803345,
+            0.9560428857803345
+          ]
+        },
+        "frame_samples": 384,
+        "selected_rows": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "samples": 23808
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-ipa-home--energy-0.8.wav",
+  "wav_sha256": "a02b1a0d893d76797df7ef8512ad29a29f00f8e1bb41f7e423e8c4dbd20e28d7",
+  "metrics": {
+    "samples": 23808,
+    "duration_seconds": 0.992,
+    "rms_dbfs": -21.99654774067038,
+    "peak_dbfs": -7.679238157408198,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 261.1193300642212,
+      "p10_hz": 183.56954969031307,
+      "p90_hz": 309.4267512155227,
+      "voiced_frames": 49,
+      "total_frames": 95
+    },
+    "low_level_threshold_dbfs": -54.483783120619094,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "model_frame_window": {
+      "start_seconds": 0.016,
+      "end_seconds": 0.704,
+      "f0": {
+        "median_hz": 256.17102370322004,
+        "p10_hz": 183.4940641833367,
+        "p90_hz": 309.5228680577287,
+        "voiced_frames": 48,
+        "total_frames": 68
+      },
+      "rms_dbfs": -20.444698905755576
+    }
+  },
+  "timings": {
+    "prepare_seconds": 0.00029720000020461157,
+    "inference_seconds": 1.149437099997158,
+    "analysis_seconds": 0.003142899997328641,
+    "case_seconds": 1.1644692000008945,
+    "rtf": 1.1587067540293932
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 1782366208,
+    "process_peak_working_set_bytes": 1782464512,
+    "torch_peak_allocated_bytes": 529820672,
+    "torch_peak_reserved_bytes": 578813952
+  }
+}

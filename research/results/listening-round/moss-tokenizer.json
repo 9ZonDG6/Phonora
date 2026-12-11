@@ -1,0 +1,100 @@
+{
+  "repo": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+  "revision": "d6c6076c164060c822fbc6ef9fce409cb5f99cc6",
+  "tokenizer_sha256": "06902d1fb775216338802205886a24bc715ccc606bd872a892e3d3c83ca1b9e2",
+  "configuration": "BPE",
+  "cases": [
+    {
+      "input": "/θɪn/",
+      "ids": [
+        14,
+        88538,
+        145076,
+        77,
+        14
+      ],
+      "decoded": "/θɪn/",
+      "exact": true
+    },
+    {
+      "input": "/tɪn/",
+      "ids": [
+        5523,
+        145076,
+        77,
+        14
+      ],
+      "decoded": "/tɪn/",
+      "exact": true
+    },
+    {
+      "input": "/ˈmamə ˈmɨlə ˈramʊ/",
+      "ids": [
+        14,
+        144936,
+        76,
+        309,
+        98538,
+        220,
+        144936,
+        76,
+        147030,
+        75,
+        98538,
+        220,
+        144936,
+        2396,
+        145676,
+        14
+      ],
+      "decoded": "/ˈmamə ˈmɨlə ˈramʊ/",
+      "exact": true
+    },
+    {
+      "input": "/ǃa/",
+      "ids": [
+        14,
+        150326,
+        64,
+        14
+      ],
+      "decoded": "/ǃa/",
+      "exact": true
+    },
+    {
+      "input": "/kʼa/",
+      "ids": [
+        14109,
+        144803,
+        64,
+        14
+      ],
+      "decoded": "/kʼa/",
+      "exact": true
+    },
+    {
+      "input": "/ãː/",
+      "ids": [
+        14,
+        3202,
+        145231,
+        14
+      ],
+      "decoded": "/ãː/",
+      "exact": false
+    },
+    {
+      "input": "/ǂɬχ/",
+      "ids": [
+        14,
+        147359,
+        133,
+        105,
+        89102,
+        14
+      ],
+      "decoded": "/ǂɬχ/",
+      "exact": true
+    }
+  ]
+}

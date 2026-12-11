@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "ru-conversational",
+    "mode": "text",
+    "input": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "title": "Разговорная речь",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "error",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "error": "LocalEntryNotFoundError: Cannot find an appropriate cached snapshot folder for the specified revision on the local disk and outgoing traffic has been disabled. To enable repo look-ups and downloads online, set 'HF_HUB_OFFLINE=0' as environment variable.",
+  "resources": {
+    "process_rss_bytes": 5580582912,
+    "process_peak_working_set_bytes": 5580587008,
+    "torch_peak_allocated_bytes": 1728513024,
+    "torch_peak_reserved_bytes": 2787115008
+  }
+}

@@ -1,0 +1,15 @@
+# Install torch==2.8.0 and torchaudio==2.8.0 from the PyTorch CUDA 12.6 index first.
+numpy==1.26.4
+scipy==1.15.3
+praat-parselmouth==0.4.6
+psutil==7.0.0
+huggingface-hub==0.36.0
+espeakng-loader==0.2.4
+phonemizer-fork==3.3.2
+dotwiz==0.4.0
+dragonmapper==0.2.6
+pypinyin==0.47.1
+matplotlib==3.9.4
+imageio==2.34.2
+transphone==1.5.3
+pip==25.3

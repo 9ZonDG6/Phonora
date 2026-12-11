@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "ru-conversational",
+    "mode": "text",
+    "input": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "title": "Разговорная речь",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "error",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "error": "AcceleratorError: CUDA error: device-side assert triggered\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n",
+  "resources": {
+    "process_rss_bytes": 2030587904,
+    "process_peak_working_set_bytes": 2765426688,
+    "torch_peak_allocated_bytes": 2276942848,
+    "torch_peak_reserved_bytes": 2684354560
+  }
+}

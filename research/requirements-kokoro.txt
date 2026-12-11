@@ -1,0 +1,5 @@
+kokoro==0.9.4
+misaki==0.9.4
+transformers==4.57.1
+ruaccent==1.6.0
+onnxruntime==1.32.0

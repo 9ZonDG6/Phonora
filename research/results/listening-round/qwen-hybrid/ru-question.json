@@ -1,0 +1,49 @@
+{
+  "case": {
+    "id": "ru-question",
+    "mode": "text",
+    "input": "Ты уже дома?",
+    "expected": "[tɨ ʊˈʐɛ ˈdomə] с вопросительной интонацией",
+    "title": "Вопрос"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-question.wav",
+  "wav_sha256": "4f7c5634b2bb2cd39977f500132ec1785aaa4434a8b9ed7f40d8da014a25620c",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 9.904924300000857,
+    "rtf": 10.317629479167561
+  },
+  "metrics": {
+    "samples": 23040,
+    "duration_seconds": 0.96,
+    "rms_dbfs": -21.254710992358063,
+    "peak_dbfs": -7.869513876009533,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 241.59807562265422,
+      "p10_hz": 217.03207694908545,
+      "p90_hz": 347.2864998880046,
+      "voiced_frames": 72,
+      "total_frames": 91
+    },
+    "low_level_threshold_dbfs": -54.24315650577552,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "Russian",
+    "max_new_tokens": 640,
+    "prompt_mode": "ICL"
+  },
+  "resources": {
+    "process_rss_bytes": 5060517888,
+    "process_peak_working_set_bytes": 5072183296,
+    "torch_peak_allocated_bytes": 3765137920,
+    "torch_peak_reserved_bytes": 5085593600
+  }
+}

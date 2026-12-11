@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "ru-ipa-narrow",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "title": "Ручная русская МФА"
+  },
+  "seed": 42,
+  "status": "unsupported",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "error": "Движок принимает текст, прямой вход МФА недоступен",
+  "resources": {
+    "process_rss_bytes": 5164027904,
+    "process_peak_working_set_bytes": 5173075968,
+    "torch_peak_allocated_bytes": 3805346304,
+    "torch_peak_reserved_bytes": 5085593600
+  }
+}

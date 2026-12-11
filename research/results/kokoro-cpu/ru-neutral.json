@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-neutral",
+  "case": {
+    "id": "ru-neutral",
+    "mode": "text",
+    "input": "Мама мыла раму.",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "property": "Нейтральное высказывание, безударная редукция."
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cpu",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "Мама мыла раму.",
+      "encoding": {
+        "g2p": "Kokoro RU RuG2P",
+        "g2p_sha256": "d45057711b453a6349dac9d56b24272feaba42fbbd9ce43304dc9d82404777b4",
+        "espeak_version": [
+          1,
+          52,
+          0
+        ],
+        "espeak_ru_dict_sha256": "fec9c58731c7670b31ec6c36045d954760308234057c449565878b7e17266433",
+        "accentuator": {
+          "repo": "ruaccent/accentuator",
+          "revision": "b78ae5ea1e62beaf138bed1865cd8c3b0b5ca855",
+          "device": "cpu",
+          "sha256": {
+            "dictionary/accents.json.gz": "aa460ebba90de00fbbf3d41d121961f605b98667e45efb7920f127473b15515e",
+            "dictionary/omographs.json.gz": "04a9e81c68d65f65ba493fe0110f99e79087548c2beeec3032e2b66e28706f36",
+            "dictionary/yo_words.json.gz": "a19fa89a964a0691d9fe4ee384783e3934904891843d8f59a1c480d67947a82a",
+            "dictionary/yo_homographs.json.gz": "c4ee777bbbab87f9eac838f370ad92974e079d02b21903e480c54b5f0c8c60d1",
+            "nn/nn_accent/model.onnx": "4e393144e45626f6f1062a0784ef06f921b97321a8e7b87ac2a09a892286500a",
+            "nn/nn_omograph/turbo3.1/model.onnx": "2cb6a174c4cdb45bd3132b4f7c8a3779fc4b6869863180ed7d0e421bcd453dbd",
+            "nn/nn_yo_homograph_resolver/model.onnx": "42cc85bf0c4b319dfe3d89fa17b162a92fd5e1c651a657cb3d5f44978d4e70ac",
+            "nn/nn_stress_usage_predictor/model.onnx": "3d547500637b4ddfec8880ed6d1405fd50ee9d3f0131ef8a2a69dcf961dbefeb"
+          }
+        },
+        "accentuated_text": "Ма́ма мы́ла ра́му.",
+        "model_phones": "mˈɑmə mˈylə rˈɑmu.",
+        "token_ids": [
+          0,
+          55,
+          156,
+          69,
+          55,
+          83,
+          16,
+          55,
+          156,
+          67,
+          54,
+          83,
+          16,
+          60,
+          156,
+          69,
+          55,
+          63,
+          4,
+          0
+        ],
+        "voice_row": 17
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          18,
+          2,
+          3,
+          3,
+          3,
+          2,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          4,
+          3,
+          3,
+          16,
+          4,
+          1
+        ]
+      },
+      "samples": 48000
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-neutral.wav",
+  "wav_sha256": "e8ffa6691f9a7d92e3e68f344bc8630acad6ac1280edfb587840382b7580da49",
+  "metrics": {
+    "samples": 48000,
+    "duration_seconds": 2.0,
+    "rms_dbfs": -30.516109052428313,
+    "peak_dbfs": -16.214435961695834,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 272.61207936980713,
+      "p10_hz": 187.55012969707687,
+      "p90_hz": 319.57644265074754,
+      "voiced_frames": 118,
+      "total_frames": 196
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 5.022797999998147,
+    "inference_seconds": 1.9682380999984161,
+    "analysis_seconds": 0.005913699998927768,
+    "case_seconds": 7.002679499997612,
+    "rtf": 0.9841190499992081
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3014230016,
+    "process_peak_working_set_bytes": 3095121920,
+    "torch_peak_allocated_bytes": null,
+    "torch_peak_reserved_bytes": null
+  }
+}

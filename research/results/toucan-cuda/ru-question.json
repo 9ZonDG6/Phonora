@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-question",
+  "case": {
+    "id": "ru-question",
+    "mode": "text",
+    "input": "Ты уже дома?",
+    "expected": "[tɨ ʊˈʐɛ ˈdomə] с вопросительной интонацией",
+    "property": "Интонация общего вопроса."
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "toucan",
+  "model": {
+    "repo": "Flux9665/ToucanTTS",
+    "weights_revision": "e0afe0ef703d2178dd7dc74ec298693ddb10e720",
+    "code_revision": "3cc2094d9c7123336eda7e299ac0bc90319ca9ff",
+    "weights_sha256": {
+      "ToucanTTS.pt": "b36d5d79669ef2b36b1edbf6196132ba95c9e6b03c799d679191e259fe561a59",
+      "Vocoder.pt": "3f4fa1ea04b2f723cdf4b7fed3ccc73b07fd8dd84723f1e8bc7dee80094ffdbf"
+    },
+    "voice": "default_emb",
+    "language": "rus",
+    "espeak_version": [
+      1,
+      52,
+      0
+    ],
+    "sample_rate": 24000,
+    "prosody_creativity": 0.1
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "Ты уже дома?",
+      "encoding": {
+        "g2p": "espeak-ng + Toucan postprocess",
+        "raw_g2p": "tˈy ˈuʒy dˈoma?",
+        "model_phones": "~tˈy ˈuʒy dˈoma?~#"
+      },
+      "internal": {
+        "duration_frames": [
+          1,
+          4,
+          6,
+          0,
+          9,
+          5,
+          4,
+          0,
+          6,
+          7,
+          6,
+          5,
+          11,
+          2,
+          2
+        ],
+        "pitch_model_units": [
+          1.0496180057525635,
+          1.0496180057525635,
+          1.1325795650482178,
+          0.001405338291078806,
+          1.0969407558441162,
+          1.0242667198181152,
+          1.045786738395691,
+          0.002200906863436103,
+          0.9643663763999939,
+          0.9668616056442261,
+          0.9267466068267822,
+          0.9014514684677124,
+          0.9068812131881714,
+          0.9068812131881714,
+          0.9068812131881714
+        ],
+        "energy_model_units": [
+          0.4452303349971771,
+          0.4452303349971771,
+          1.557411551475525,
+          -0.006027593277394772,
+          1.5332602262496948,
+          1.0996206998825073,
+          1.605904221534729,
+          -0.0080338753759861,
+          0.97527015209198,
+          1.5712754726409912,
+          1.386448621749878,
+          1.0662654638290405,
+          0.17108049988746643,
+          0.17108049988746643,
+          0.17108049988746643
+        ],
+        "requested_curves": {},
+        "frame_samples": 384,
+        "selected_rows": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "samples": 26112
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-question.wav",
+  "wav_sha256": "93e14d12c6fc857bfb596d3402ba809be22c09e912b4d170a388e4e31ef240be",
+  "metrics": {
+    "samples": 26112,
+    "duration_seconds": 1.088,
+    "rms_dbfs": -20.915086349397747,
+    "peak_dbfs": -7.527946771923599,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 224.6583046623543,
+      "p10_hz": 190.16888404414195,
+      "p90_hz": 285.5408986257766,
+      "voiced_frames": 80,
+      "total_frames": 104
+    },
+    "low_level_threshold_dbfs": -51.865702095647855,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "model_frame_window": {
+      "start_seconds": 0.016,
+      "end_seconds": 0.848,
+      "f0": {
+        "median_hz": 227.18462536709865,
+        "p10_hz": 190.52143627955866,
+        "p90_hz": 285.73427871349514,
+        "voiced_frames": 78,
+        "total_frames": 82
+      },
+      "rms_dbfs": -19.755024831457757
+    }
+  },
+  "timings": {
+    "prepare_seconds": 0.0005573000016738661,
+    "inference_seconds": 0.8622250000007625,
+    "analysis_seconds": 0.0035702999994100537,
+    "case_seconds": 0.871631800000614,
+    "rtf": 0.7924862132359949
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 1725976576,
+    "process_peak_working_set_bytes": 1739108352,
+    "torch_peak_allocated_bytes": 529950208,
+    "torch_peak_reserved_bytes": 566231040
+  }
+}

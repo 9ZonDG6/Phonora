@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "ipa-thin",
+    "mode": "ipa",
+    "input": "[θɪn]",
+    "expected": "Английское thin с начальным [θ]",
+    "title": "МФА вне русского"
+  },
+  "seed": 42,
+  "status": "unsupported",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "error": "Движок принимает текст, прямой вход МФА недоступен",
+  "resources": {
+    "process_rss_bytes": 6084534272,
+    "process_peak_working_set_bytes": 6084710400,
+    "torch_peak_allocated_bytes": 1486493184,
+    "torch_peak_reserved_bytes": 1570766848
+  }
+}

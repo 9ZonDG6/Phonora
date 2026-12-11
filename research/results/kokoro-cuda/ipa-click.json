@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "artifact": "ipa-click",
+  "case": {
+    "id": "ipa-click",
+    "mode": "ipa",
+    "input": "[ǃa]",
+    "expected": "Постальвеолярный щёлкающий [ǃ] перед гласным",
+    "property": "Вход вне русской фонетики.",
+    "ipa_role": "context",
+    "targets": [
+      "ǃ"
+    ]
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [],
+  "status": "rejected",
+  "error": "В словаре Kokoro RU нет знаков: ['ǃ']",
+  "stage": "prepare",
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3397574656,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 581867520,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

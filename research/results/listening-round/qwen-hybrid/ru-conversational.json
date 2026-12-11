@@ -1,0 +1,58 @@
+{
+  "case": {
+    "id": "ru-conversational",
+    "mode": "text",
+    "input": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "title": "Разговорная речь",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-conversational.wav",
+  "wav_sha256": "22bf90e3e090785e8d334bd8981a2d520b642669891d924835bb12304875c7d6",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 43.744068300002255,
+    "rtf": 11.391684453125588
+  },
+  "metrics": {
+    "samples": 92160,
+    "duration_seconds": 3.84,
+    "rms_dbfs": -23.03267406686252,
+    "peak_dbfs": -6.409324602392052,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 212.43727482975234,
+      "p10_hz": 175.02549173183021,
+      "p90_hz": 269.4813450806625,
+      "voiced_frames": 230,
+      "total_frames": 380
+    },
+    "low_level_threshold_dbfs": -53.073224127505405,
+    "pause_duration_seconds": 0.2200000000000002,
+    "pauses": [
+      {
+        "start_seconds": 2.21,
+        "end_seconds": 2.31
+      },
+      {
+        "start_seconds": 3.12,
+        "end_seconds": 3.24
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "Russian",
+    "max_new_tokens": 640,
+    "prompt_mode": "ICL"
+  },
+  "resources": {
+    "process_rss_bytes": 4654628864,
+    "process_peak_working_set_bytes": 4654706688,
+    "torch_peak_allocated_bytes": 3822978048,
+    "torch_peak_reserved_bytes": 5085593600
+  }
+}

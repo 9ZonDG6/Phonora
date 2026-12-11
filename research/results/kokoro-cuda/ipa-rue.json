@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "artifact": "ipa-rue",
+  "case": {
+    "id": "ipa-rue",
+    "mode": "ipa",
+    "input": "[ʁy]",
+    "expected": "Французское rue, [ʁ] перед [y]",
+    "property": "Нерусская коартикуляция при зафиксированном языковом условии модели.",
+    "ipa_role": "context",
+    "targets": [
+      "ʁ",
+      "y"
+    ]
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[ʁy]",
+      "encoding": {
+        "ipa_nfd": "ʁy",
+        "notation": "narrow",
+        "changed_encodings": [],
+        "model_phones": "ʁy",
+        "token_ids": [
+          0,
+          128,
+          67,
+          0
+        ],
+        "voice_row": 1
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          13,
+          5,
+          15,
+          7
+        ]
+      },
+      "samples": 24000
+    }
+  ],
+  "status": "ok",
+  "wav": "ipa-rue.wav",
+  "wav_sha256": "88f70eca41d361130e622b0d01ed5fb9fbc49de38a200ae583edd77d044b1218",
+  "metrics": {
+    "samples": 24000,
+    "duration_seconds": 1.0,
+    "rms_dbfs": -35.44965738070445,
+    "peak_dbfs": -19.84012782224847,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 260.5122008150207,
+      "p10_hz": 227.86047526773766,
+      "p90_hz": 294.64263227692,
+      "voiced_frames": 44,
+      "total_frames": 96
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 0.00010400000246590935,
+    "inference_seconds": 0.07814280000093277,
+    "analysis_seconds": 0.0030358000003616326,
+    "case_seconds": 0.08752740000272752,
+    "rtf": 0.07814280000093277
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3389861888,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 657968128,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "artifact": "ipa-thin",
+  "case": {
+    "id": "ipa-thin",
+    "mode": "ipa",
+    "input": "[θɪn]",
+    "expected": "Английское thin с начальным [θ]",
+    "property": "Нерусский фрикатив в слове.",
+    "ipa_role": "context",
+    "targets": [
+      "θ"
+    ]
+  },
+  "seed": 42,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "kokoro",
+  "model": {
+    "repo": "zaakirio/kokoro-ru",
+    "weights_revision": "d649c57b239b18c4c384378127cbf01dba039bc1",
+    "weights_sha256": {
+      "kokoro-ru-v2-base.pth": "3bbee5bc05cfa182afc365b9116eaed8355f939c3c0af8aa0e43fdc45343ca15",
+      "voices/sveta.pt": "248c00e98f7ce20c31ff5537b52ea3d3b204a58845d86da73960f30f112f60a7"
+    },
+    "config_sha256": "e4da95d48ae0f937adeda8dd99a804941913327e6d7607a7a15de11abb69a120",
+    "voice": "sveta",
+    "sample_rate": 24000
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[θɪn]",
+      "encoding": {
+        "ipa_nfd": "θɪn",
+        "notation": "narrow",
+        "changed_encodings": [],
+        "model_phones": "θɪn",
+        "token_ids": [
+          0,
+          119,
+          102,
+          56,
+          0
+        ],
+        "voice_row": 2
+      },
+      "internal": {
+        "speed": 1.0,
+        "decoder_override": null,
+        "duration_frames": [
+          20,
+          4,
+          5,
+          15,
+          8
+        ]
+      },
+      "samples": 31200
+    }
+  ],
+  "status": "ok",
+  "wav": "ipa-thin.wav",
+  "wav_sha256": "4f7b2ab603dbf43b3bf76687713399c933e65c04827c23013f40c3b047911a02",
+  "metrics": {
+    "samples": 31200,
+    "duration_seconds": 1.3,
+    "rms_dbfs": -36.16673854785928,
+    "peak_dbfs": -16.93845672347595,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 290.2837781974139,
+      "p10_hz": 269.6038850792641,
+      "p90_hz": 308.11121714962337,
+      "voiced_frames": 27,
+      "total_frames": 126
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": []
+  },
+  "timings": {
+    "prepare_seconds": 9.840000348049216e-05,
+    "inference_seconds": 0.09180950000154553,
+    "analysis_seconds": 0.0034167999983765185,
+    "case_seconds": 0.10068310000133351,
+    "rtf": 0.07062269230888117
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 3391725568,
+    "process_peak_working_set_bytes": 3454013440,
+    "torch_peak_allocated_bytes": 663064064,
+    "torch_peak_reserved_bytes": 765460480
+  }
+}

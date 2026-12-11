@@ -1,0 +1,494 @@
+{
+  "schema_version": 1,
+  "seed": 2188011773995781930,
+  "pairs": {
+    "P01": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--pitch-1.2.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P02": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--pitch-1.2.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P03": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-aspiration.wav",
+          "gain": 3.901665922474227
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-aspiration.wav",
+          "gain": 0.3489696416553807
+        }
+      }
+    },
+    "P04": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-length-long-context.wav",
+          "gain": 3.276152119028587
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-length-long-context.wav",
+          "gain": 0.9933144588350359
+        }
+      }
+    },
+    "P05": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-stress-first.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-stress-second.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P06": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-length-short-context.wav",
+          "gain": 0.7126133412253478
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-length-short-context.wav",
+          "gain": 3.302033230675
+        }
+      }
+    },
+    "P07": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--duration-1.2.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P08": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-reduced-a.wav",
+          "gain": 0.9704537726307374
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-reduced-a.wav",
+          "gain": 2.599143717885283
+        }
+      }
+    },
+    "P09": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-nasal-nfc.wav",
+          "gain": 1.4280707492482554
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-nasal-nfc.wav",
+          "gain": 4.74595036541399
+        }
+      }
+    },
+    "P10": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-neutral.wav",
+          "gain": 2.3794350545009872
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-neutral.wav",
+          "gain": 0.5380183187906038
+        }
+      }
+    },
+    "P11": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-nasal-context.wav",
+          "gain": 3.432736851316121
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-nasal-context.wav",
+          "gain": 0.35876847379314
+        }
+      }
+    },
+    "P12": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-a-long.wav",
+          "gain": 4.758305421289425
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-a-long.wav",
+          "gain": 1.4277931566272772
+        }
+      }
+    },
+    "P13": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-baseline.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-pitch.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P14": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-exclamation.wav",
+          "gain": 2.6404158188898155
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-exclamation.wav",
+          "gain": 0.5605554626433887
+        }
+      }
+    },
+    "P15": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-theta.wav",
+          "gain": 18.725703859072038
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-theta.wav",
+          "gain": 2.0294985657735625
+        }
+      }
+    },
+    "P16": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-question.wav",
+          "gain": 2.3834055660071876
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-question.wav",
+          "gain": 0.7866006799228612
+        }
+      }
+    },
+    "P17": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-palatalized.wav",
+          "gain": 1.174253656130275
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-palatalized.wav",
+          "gain": 3.420559294982208
+        }
+      }
+    },
+    "P18": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-baseline.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-duration.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P19": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-schwa.wav",
+          "gain": 2.745521656712839
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-schwa.wav",
+          "gain": 21.55040850796826
+        }
+      }
+    },
+    "P20": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--duration-1.2.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P21": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-a.wav",
+          "gain": 0.9666421134493659
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-a.wav",
+          "gain": 4.494795119337176
+        }
+      }
+    },
+    "P22": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--energy-1.2.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P23": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-stress-first.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-stress-second.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P24": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-y.wav",
+          "gain": 1.4415474090829739
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-y.wav",
+          "gain": 4.414937504981471
+        }
+      }
+    },
+    "P25": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ipa-aspiration-plain.wav",
+          "gain": 0.3225348795367014
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-aspiration-plain.wav",
+          "gain": 3.8772983536490306
+        }
+      }
+    },
+    "P26": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-nasal-nfd.wav",
+          "gain": 4.74595036541399
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-nasal-nfd.wav",
+          "gain": 1.4280707492482554
+        }
+      }
+    },
+    "P27": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-palatal-plain.wav",
+          "gain": 3.417551074332504
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-palatal-plain.wav",
+          "gain": 1.045388383461135
+        }
+      }
+    },
+    "P28": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--energy-1.2.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow--baseline.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P29": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-ipa-narrow.wav",
+          "gain": 2.5544846971565276
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow.wav",
+          "gain": 0.4617579602092953
+        }
+      }
+    },
+    "P30": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-rue.wav",
+          "gain": 4.192594584577302
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-rue.wav",
+          "gain": 0.5390518532144284
+        }
+      }
+    },
+    "P31": {
+      "cross_model_rms_match": false,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-baseline.wav",
+          "gain": 1.0
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-ipa-narrow--local-energy.wav",
+          "gain": 1.0
+        }
+      }
+    },
+    "P32": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ru-homographs.wav",
+          "gain": 2.1826857092223384
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ru-homographs.wav",
+          "gain": 0.49621156538119904
+        }
+      }
+    },
+    "P33": {
+      "cross_model_rms_match": true,
+      "common_headroom": 1.0,
+      "sources": {
+        "A": {
+          "wav": "research\\results\\kokoro-cuda\\ipa-thin.wav",
+          "gain": 4.553411786612991
+        },
+        "B": {
+          "wav": "research\\results\\toucan-cuda\\ipa-thin.wav",
+          "gain": 0.3753622601506902
+        }
+      }
+    }
+  },
+  "skipped_missing_audio": [
+    [
+      "research\\results\\toucan-cuda\\ipa-affricate.wav",
+      "research\\results\\kokoro-cuda\\ipa-affricate.wav"
+    ],
+    [
+      "research\\results\\toucan-cuda\\ipa-affricate-below.wav",
+      "research\\results\\kokoro-cuda\\ipa-affricate-below.wav"
+    ],
+    [
+      "research\\results\\toucan-cuda\\ipa-dental.wav",
+      "research\\results\\kokoro-cuda\\ipa-dental.wav"
+    ],
+    [
+      "research\\results\\toucan-cuda\\ipa-velum.wav",
+      "research\\results\\kokoro-cuda\\ipa-velum.wav"
+    ],
+    [
+      "research\\results\\toucan-cuda\\ipa-click.wav",
+      "research\\results\\kokoro-cuda\\ipa-click.wav"
+    ],
+    [
+      "research\\results\\toucan-cuda\\ipa-secondary-stress.wav",
+      "research\\results\\kokoro-cuda\\ipa-secondary-stress.wav"
+    ]
+  ]
+}

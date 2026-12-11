@@ -1,0 +1,49 @@
+{
+  "case": {
+    "id": "ru-question",
+    "mode": "text",
+    "input": "Ты уже дома?",
+    "expected": "[tɨ ʊˈʐɛ ˈdomə] с вопросительной интонацией",
+    "title": "Вопрос"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-question.wav",
+  "wav_sha256": "e71d4d57dbcb5e4f811c3e31c3a616f233e0bfc88e086db406bd2c281340f580",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 6.9088405999973475,
+    "rtf": 7.360270525565356
+  },
+  "metrics": {
+    "samples": 22528,
+    "duration_seconds": 0.9386666666666666,
+    "rms_dbfs": -19.62740290977693,
+    "peak_dbfs": -6.719583193886136,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 237.6543110244935,
+      "p10_hz": 202.7003550763164,
+      "p90_hz": 255.24093757235963,
+      "voiced_frames": 75,
+      "total_frames": 89
+    },
+    "low_level_threshold_dbfs": -51.78736336255368,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 1
+  },
+  "parameters": {
+    "accentuated_text": "Т+ы уж+е д+ома?",
+    "accentuated_reference": "Прич+иной деб+атов ст+али разногл+асия.",
+    "nfe_step": 48
+  },
+  "resources": {
+    "process_rss_bytes": 6081888256,
+    "process_peak_working_set_bytes": 6084399104,
+    "torch_peak_allocated_bytes": 1466936320,
+    "torch_peak_reserved_bytes": 1570766848
+  }
+}

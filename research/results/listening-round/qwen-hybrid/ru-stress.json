@@ -1,0 +1,54 @@
+{
+  "case": {
+    "id": "ru-stress",
+    "mode": "text",
+    "input": "Она позвонит и закажет свеклу и творог.",
+    "expected": "позвони́т, свёклу, творо́г или тво́рог",
+    "title": "Сложные ударения"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-stress.wav",
+  "wav_sha256": "5ad3d16b85ebfb18cbf7786c6e16286a1e75a5f4271915ededd377fd2d436705",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 16.73851149999973,
+    "rtf": 5.506089309210438
+  },
+  "metrics": {
+    "samples": 72960,
+    "duration_seconds": 3.04,
+    "rms_dbfs": -21.153871268028993,
+    "peak_dbfs": -6.981081047802346,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 214.7911672997903,
+      "p10_hz": 195.39002971724997,
+      "p90_hz": 249.6982844763664,
+      "voiced_frames": 190,
+      "total_frames": 300
+    },
+    "low_level_threshold_dbfs": -51.685213263723554,
+    "pause_duration_seconds": 0.10000000000000009,
+    "pauses": [
+      {
+        "start_seconds": 2.23,
+        "end_seconds": 2.33
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "Russian",
+    "max_new_tokens": 640,
+    "prompt_mode": "ICL"
+  },
+  "resources": {
+    "process_rss_bytes": 5164019712,
+    "process_peak_working_set_bytes": 5173075968,
+    "torch_peak_allocated_bytes": 3805346304,
+    "torch_peak_reserved_bytes": 5085593600
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "case": {
+    "id": "ru-conversational",
+    "mode": "text",
+    "input": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "title": "Разговорная речь",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "error",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "error": "ValueError: Выход модели должен быть конечным непустым монофоническим сигналом",
+  "resources": {
+    "process_rss_bytes": 5816020992,
+    "process_peak_working_set_bytes": 5843132416,
+    "torch_peak_allocated_bytes": 846651392,
+    "torch_peak_reserved_bytes": 901775360
+  }
+}

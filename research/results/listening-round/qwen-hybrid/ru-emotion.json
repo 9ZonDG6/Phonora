@@ -1,0 +1,54 @@
+{
+  "case": {
+    "id": "ru-emotion",
+    "mode": "text",
+    "input": "Неужели получилось? Я так долго этого ждал!",
+    "expected": "Неуже́ли получи́лось? Я так до́лго э́того ждал!",
+    "title": "Эмоциональная реплика"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-emotion.wav",
+  "wav_sha256": "96583386a41d1b2d5378a37fca5606b15dd6a6b4a17a420df5c7c1df3dd1f97a",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 16.926101900000504,
+    "rtf": 5.037530327381102
+  },
+  "metrics": {
+    "samples": 80640,
+    "duration_seconds": 3.36,
+    "rms_dbfs": -21.082298840854335,
+    "peak_dbfs": -6.09771120685874,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 247.27839854250348,
+      "p10_hz": 187.18543763691898,
+      "p90_hz": 297.47730828370453,
+      "voiced_frames": 204,
+      "total_frames": 332
+    },
+    "low_level_threshold_dbfs": -51.07179439661447,
+    "pause_duration_seconds": 0.22999999999999998,
+    "pauses": [
+      {
+        "start_seconds": 1.41,
+        "end_seconds": 1.64
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "Russian",
+    "max_new_tokens": 640,
+    "prompt_mode": "ICL"
+  },
+  "resources": {
+    "process_rss_bytes": 5118980096,
+    "process_peak_working_set_bytes": 5126176768,
+    "torch_peak_allocated_bytes": 3822821888,
+    "torch_peak_reserved_bytes": 5085593600
+  }
+}

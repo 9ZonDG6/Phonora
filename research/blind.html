@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phonora — слепое прослушивание</title>
+<style>
+  :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #101413; color: #eef4ed; }
+  body { margin: 0; }
+  main { width: min(1050px, 100% - 32px); margin: 44px auto; }
+  header { display:flex; flex-wrap:wrap; align-items:baseline; gap: .75rem 1.5rem; border-bottom: 1px solid #36463e; }
+  h1 { font-size: clamp(1.7rem, 3vw, 2.45rem); letter-spacing: -.04em; margin: 0 0 14px; }
+  h2 { margin: 0 0 14px; font-size: 1.14rem; }
+  p { line-height: 1.6; margin-top: 0; }
+  small, #progress, #status, .hint { color: #acbfb3; }
+  .layout { display: grid; grid-template-columns: minmax(170px, .7fr) minmax(300px, 2fr); gap: 22px; margin-top: 26px; }
+  nav, section { border: 1px solid #36463e; border-radius: 14px; padding: 18px; background: #18201d; }
+  nav { align-self: start; }
+  button, select, textarea { font: inherit; background: #23322a; color: inherit; border: 1px solid #536a5b; border-radius: 8px; padding: 9px 12px; }
+  button { cursor: pointer; }
+  button:hover { background: #31493a; }
+  button[aria-pressed=true] { background: #ade4ba; border-color: #ade4ba; color: #13251a; font-weight: 675; }
+  nav button { display: block; width: 100%; text-align: left; margin: 8px 0; }
+  #input { font-size: 1.2rem; min-height: 3rem; overflow-wrap: anywhere; }
+  #variants { display:flex; flex-wrap:wrap; gap: 8px; }
+  audio { width: 100%; margin: 15px 0 9px; }
+  .controls, .save { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  .rating { display: grid; grid-template-columns: 1fr 90px; gap: 10px; align-items:center; }
+  form { border-top: 1px solid #36463e; margin-top: 21px; padding-top: 17px; }
+  .comment { display: grid; gap: 8px; margin: 17px 0; }
+  textarea { resize: vertical; min-height: 68px; }
+  #save { background: #ade4ba; color: #13251a; font-weight: 675; }
+  :focus-visible { outline: 2px solid #d5f1a9; outline-offset: 3px; }
+  @media (max-width: 700px) { main { margin-top: 20px; } .layout { grid-template-columns: 1fr; } }
+</style>
+<main>
+  <header><h1>Слепое прослушивание</h1><p id="progress" aria-live="polite">Загрузка…</p></header>
+  <div class="layout">
+    <nav><h2>Примеры</h2><div id="examples"></div></nav>
+    <section aria-label="Воспроизведение и оценка">
+      <h2 id="title"></h2>
+      <p id="input"></p>
+      <div id="variants" aria-label="Варианты одного примера"></div>
+      <audio id="audio" controls preload="metadata"></audio>
+      <div class="controls"><button id="replay" type="button">С начала</button><small>Буквы перемешаны отдельно для каждого примера.</small></div>
+      <form>
+        <p class="hint">От 1 до 5, где 5 — лучший результат. Если признак трудно оценить, пропустите его.</p>
+        <div class="rating" id="ratings"></div>
+        <label class="comment">Комментарий<textarea id="comment" maxlength="2500"></textarea></label>
+        <div class="save"><button id="save" type="submit">Сохранить оценку</button><span id="status" role="status"></span></div>
+      </form>
+    </section>
+  </div>
+</main>
+<script type="module">
+  const $ = id => document.getElementById(id);
+  const audio = $('audio');
+  const dimensions = {naturalness:'Естественность', pronunciation:'Точность произношения', intonation:'Интонация и паузы', cleanliness:'Отсутствие артефактов', voice:'Стабильность голоса'};
+  const form = document.querySelector('form');
+  let cases, scores, selectedCase = 0, selectedVariant = 0, pending = false;
+  for (const [key, label] of Object.entries(dimensions)) {
+    const node = document.createElement('label');
+    node.htmlFor = key;
+    node.textContent = label;
+    const select = document.createElement('select');
+    select.id = key;
+    for (const value of ['', 1, 2, 3, 4, 5]) select.add(new Option(value || '—', value));
+    $('ratings').append(node, select);
+  }
+  const variant = () => cases[selectedCase].variants[selectedVariant];
+  const fields = () => ({comment:$('comment').value, ratings:Object.fromEntries(Object.keys(dimensions).map(key => [key, Number($(key).value) || null]))});
+  async function save(explicit) {
+    const id = variant().id;
+    const values = fields();
+    const previous = scores[id];
+    if (!explicit && JSON.stringify(values) === JSON.stringify(previous || {comment:'', ratings:Object.fromEntries(Object.keys(dimensions).map(k => [k, null]))})) return;
+    const response = await fetch('/score', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({id, ...values})});
+    if (!response.ok) throw new Error('Оценку не удалось сохранить.');
+    scores[id] = values;
+  }
+  function button(label, active, fn) {
+    const item = document.createElement('button');
+    item.type = 'button'; item.textContent = label;
+    item.setAttribute('aria-pressed', active);
+    item.onclick = fn;
+    return item;
+  }
+  function progress() {
+    const total = cases.reduce((sum, item) => sum + item.variants.length, 0);
+    const rated = Object.values(scores).filter(item => item.ratings.naturalness !== null).length;
+    $('progress').textContent = `Естественность оценена у ${rated} из ${total} вариантов`;
+  }
+  function show() {
+    const item = cases[selectedCase];
+    const current = variant();
+    $('title').textContent = item.title;
+    $('input').textContent = item.input;
+    $('examples').replaceChildren(...cases.map((c, i) => button(c.title, i === selectedCase, () => change(i, 0))));
+    $('variants').replaceChildren(...item.variants.map((v, i) => button(v.label, i === selectedVariant, () => change(selectedCase, i))));
+    audio.src = `/${current.id}.wav`;
+    const saved = scores[current.id];
+    $('comment').value = saved?.comment || '';
+    for (const key of Object.keys(dimensions)) $(key).value = saved?.ratings[key] ?? '';
+    $('status').textContent = saved ? 'Оценка сохранена' : '';
+    progress();
+  }
+  async function change(i, j) {
+    if (pending || i === selectedCase && j === selectedVariant) return;
+    pending = true;
+    try { await save(false); selectedCase = i; selectedVariant = j; show(); }
+    catch (error) { $('status').textContent = error.message; }
+    finally { pending = false; }
+  }
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (pending || !cases) return;
+    pending = true;
+    try { await save(true); $('status').textContent = 'Оценка сохранена'; progress(); }
+    catch (error) { $('status').textContent = error.message; }
+    finally { pending = false; }
+  });
+  $('replay').onclick = () => { audio.currentTime = 0; audio.play().catch(() => { $('status').textContent = 'Аудио не удалось воспроизвести.'; }); };
+  try {
+    [cases, scores] = await Promise.all(['/index.json','/scores.json'].map(async url => {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error('Пакет прослушивания недоступен.');
+      return response.json();
+    }));
+    show();
+  } catch (error) { $('progress').textContent = error.message; }
+</script>
+</html>

@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "artifact": "ru-ipa-home--different-seed",
+  "case": {
+    "id": "ru-ipa-home",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈdomə]",
+    "expected": "[ˈmamə ˈdomə]",
+    "property": "Вторая контрольная фраза, иное соседство звуков.",
+    "control_probe": true
+  },
+  "seed": 43,
+  "control": {
+    "kind": "natural",
+    "factor": 1.0,
+    "span": null
+  },
+  "run_metadata": "run.json",
+  "engine": "toucan",
+  "model": {
+    "repo": "Flux9665/ToucanTTS",
+    "weights_revision": "e0afe0ef703d2178dd7dc74ec298693ddb10e720",
+    "code_revision": "3cc2094d9c7123336eda7e299ac0bc90319ca9ff",
+    "weights_sha256": {
+      "ToucanTTS.pt": "b36d5d79669ef2b36b1edbf6196132ba95c9e6b03c799d679191e259fe561a59",
+      "Vocoder.pt": "3f4fa1ea04b2f723cdf4b7fed3ccc73b07fd8dd84723f1e8bc7dee80094ffdbf"
+    },
+    "voice": "default_emb",
+    "language": "rus",
+    "espeak_version": [
+      1,
+      52,
+      0
+    ],
+    "sample_rate": 24000,
+    "prosody_creativity": 0.1
+  },
+  "device": "cuda:0",
+  "dtype": "float32",
+  "waveform_alignment": null,
+  "segments": [
+    {
+      "source": "[ˈmamə ˈdomə]",
+      "encoding": {
+        "ipa_nfd": "ˈmamə ˈdomə",
+        "notation": "narrow",
+        "symbols": [
+          "~",
+          "ˈm",
+          "a",
+          "m",
+          "ə",
+          " ",
+          "ˈd",
+          "o",
+          "m",
+          "ə",
+          "~",
+          "#"
+        ],
+        "element_to_row": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "changed_encodings": []
+      },
+      "internal": {
+        "duration_frames": [
+          1,
+          4,
+          5,
+          5,
+          5,
+          0,
+          6,
+          7,
+          6,
+          5,
+          16,
+          2
+        ],
+        "pitch_model_units": [
+          1.0156582593917847,
+          1.0156582593917847,
+          1.0536644458770752,
+          1.0750092267990112,
+          1.0804253816604614,
+          0.0036226194351911545,
+          0.987068235874176,
+          0.981885552406311,
+          0.9394356608390808,
+          0.9288088083267212,
+          0.9288088083267212,
+          0.9288088083267212
+        ],
+        "energy_model_units": [
+          1.1650493144989014,
+          1.1650493144989014,
+          1.5786426067352295,
+          1.5840229988098145,
+          1.5109922885894775,
+          -0.0071233175694942474,
+          0.8279537558555603,
+          1.3447768688201904,
+          1.127251386642456,
+          0.9084819555282593,
+          0.9084819555282593,
+          0.9084819555282593
+        ],
+        "requested_curves": {},
+        "frame_samples": 384,
+        "selected_rows": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "samples": 23808
+    }
+  ],
+  "status": "ok",
+  "wav": "ru-ipa-home--different-seed.wav",
+  "wav_sha256": "5d7f107cbafcadd9752c66a186d7b0f5166806f3085d93582dece5945f81ef84",
+  "metrics": {
+    "samples": 23808,
+    "duration_seconds": 0.992,
+    "rms_dbfs": -19.14226287342223,
+    "peak_dbfs": -4.347794383143165,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 245.97139591173385,
+      "p10_hz": 186.07139787441503,
+      "p90_hz": 292.5111034645459,
+      "voiced_frames": 53,
+      "total_frames": 95
+    },
+    "low_level_threshold_dbfs": -51.93143415845043,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "model_frame_window": {
+      "start_seconds": 0.016,
+      "end_seconds": 0.704,
+      "f0": {
+        "median_hz": 253.04512651099083,
+        "p10_hz": 187.84467616485523,
+        "p90_hz": 293.8655760081393,
+        "voiced_frames": 49,
+        "total_frames": 68
+      },
+      "rms_dbfs": -17.57706893152276
+    }
+  },
+  "timings": {
+    "prepare_seconds": 0.0004287000010663178,
+    "inference_seconds": 0.8464181999988796,
+    "analysis_seconds": 0.0027144000014232006,
+    "case_seconds": 0.8548485999999684,
+    "rtf": 0.853244153224677
+  },
+  "warnings": [],
+  "resources": {
+    "process_rss_bytes": 1780117504,
+    "process_peak_working_set_bytes": 1780498432,
+    "torch_peak_allocated_bytes": 529788416,
+    "torch_peak_reserved_bytes": 578813952
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "case": {
+    "id": "ru-stress",
+    "mode": "text",
+    "input": "Она позвонит и закажет свеклу и творог.",
+    "expected": "позвони́т, свёклу, творо́г или тво́рог",
+    "title": "Сложные ударения"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float32",
+  "wav": "ru-stress.wav",
+  "wav_sha256": "5036f03a581d625d26fc819c6dd4e734752929988cfbdcfd3a11e4f580bc1b52",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 11.405324699997436,
+    "rtf": 3.791663796541701
+  },
+  "metrics": {
+    "samples": 72192,
+    "duration_seconds": 3.008,
+    "rms_dbfs": -19.6036113581167,
+    "peak_dbfs": -4.219918595929867,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 235.5820213649863,
+      "p10_hz": 213.63579172285338,
+      "p90_hz": 273.40599245382555,
+      "voiced_frames": 175,
+      "total_frames": 296
+    },
+    "low_level_threshold_dbfs": -51.44390674551082,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 1
+  },
+  "parameters": {
+    "accentuated_text": "Он+а позвон+ит и зак+ажет св+ёклу и тв+орог.",
+    "accentuated_reference": "Прич+иной деб+атов ст+али разногл+асия.",
+    "nfe_step": 48
+  },
+  "resources": {
+    "process_rss_bytes": 6084534272,
+    "process_peak_working_set_bytes": 6084710400,
+    "torch_peak_allocated_bytes": 1486493184,
+    "torch_peak_reserved_bytes": 1570766848
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "case": {
+    "id": "ru-long-sentence",
+    "mode": "text",
+    "input": "Город спешил на работу, а мне казалось, что после дождя у него появилось немного лишнего времени.",
+    "title": "Длинное предложение",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "wav": "ru-long-sentence.wav",
+  "wav_sha256": "86f32b199cd2afe1e65543e127a688c56e86b62fd1e2f58b642a06ff031686fa",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 10.053226800002449,
+    "rtf": 1.2822993367350062
+  },
+  "metrics": {
+    "samples": 188160,
+    "duration_seconds": 7.84,
+    "rms_dbfs": -23.007907817926572,
+    "peak_dbfs": -2.1333488111114858,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 113.29745853013623,
+      "p10_hz": 90.14266346707429,
+      "p90_hz": 153.9214161211186,
+      "voiced_frames": 472,
+      "total_frames": 780
+    },
+    "low_level_threshold_dbfs": -51.48405683148024,
+    "pause_duration_seconds": 0.4599999999999991,
+    "pauses": [
+      {
+        "start_seconds": 5.57,
+        "end_seconds": 5.88
+      },
+      {
+        "start_seconds": 6.45,
+        "end_seconds": 6.6
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "ru",
+    "manual_ipa_bypass": false
+  },
+  "resources": {
+    "process_rss_bytes": 5847306240,
+    "process_peak_working_set_bytes": 5850406912,
+    "torch_peak_allocated_bytes": 1748602880,
+    "torch_peak_reserved_bytes": 2797600768
+  }
+}
