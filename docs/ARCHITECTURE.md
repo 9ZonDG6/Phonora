@@ -15,10 +15,11 @@ phonora/
   tests/             # критические проверки
   pyproject.toml
   README.md
-  VISION.md
-  RESEARCH.md
-  MVP.md
-  ARCHITECTURE.md
+  docs/
+    VISION.md
+    RESEARCH.md
+    MVP.md
+    ARCHITECTURE.md
   AGENTS.md
 ```
 
