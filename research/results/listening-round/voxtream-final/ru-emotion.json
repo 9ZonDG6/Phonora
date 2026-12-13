@@ -1,0 +1,53 @@
+{
+  "case": {
+    "id": "ru-emotion",
+    "mode": "text",
+    "input": "Неужели получилось? Я так долго этого ждал!",
+    "expected": "Неуже́ли получи́лось? Я так до́лго э́того ждал!",
+    "title": "Эмоциональная реплика"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "wav": "ru-emotion.wav",
+  "wav_sha256": "f98e01142d9d179bc8af5d554249d9debfd60e6dcb9d465f803c5d538b4cc9a5",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 2.501748900000166,
+    "rtf": 1.0423953750000692
+  },
+  "metrics": {
+    "samples": 57600,
+    "duration_seconds": 2.4,
+    "rms_dbfs": -21.741743412478876,
+    "peak_dbfs": -5.5903536194684555,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 133.26865063003672,
+      "p10_hz": 110.36760769841308,
+      "p90_hz": 277.84731443247915,
+      "voiced_frames": 148,
+      "total_frames": 236
+    },
+    "low_level_threshold_dbfs": -52.34518433897982,
+    "pause_duration_seconds": 0.1499999999999999,
+    "pauses": [
+      {
+        "start_seconds": 2.23,
+        "end_seconds": 2.38
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "ru",
+    "manual_ipa_bypass": false
+  },
+  "resources": {
+    "process_rss_bytes": 5839142912,
+    "process_peak_working_set_bytes": 5842419712,
+    "torch_peak_allocated_bytes": 1751404032,
+    "torch_peak_reserved_bytes": 1876951040
+  }
+}

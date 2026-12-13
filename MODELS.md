@@ -2,6 +2,18 @@
 
 Проверка источников от 11 декабря 2026 года. Таблицы ниже описывают опубликованные веса и свойства зафиксированных ревизий. Результаты запусков Phonora и прослушивания относятся к [BENCHMARKS.md](BENCHMARKS.md).
 
+## Второй раунд E0 · 13 декабря 2026 года
+
+Первый проход по документации сохранён ниже и в [сравнении технологий](MODEL-COMPARISON.md). Для решения о следующем эксперименте используйте [фактические прогоны и условия прослушивания](LISTENING-ROUND.md). Качество русской речи, L3 и L4 остаются без слушательской оценки.
+
+| Поставка | Вход и роль | Лицензия и источник |
+|---|---|---|
+| VoXtream3 0.3.0, веса `80b7ba4` | Русский текст, ручной обход G2P. Для двух проб L1 и L2 проверены на уровне входных рядов модели. Ударение привязано к гласному. Составные элементы и дополнительные диакритики адаптер отклоняет. | [Код MIT](https://github.com/herimor/voxtream), [веса CC BY-NC 4.0](https://huggingface.co/herimor/voxtream3) |
+| Qwen3-TTS 0.6B Base, `5d83992` | Контроль естественности русского текста, кодек на CPU. Прямой вход МФА в стенде отсутствует. | [Apache-2.0](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-Base) |
+| ESpeech-TTS-1 RL-V2, `f582b6e` | Текст с RUAccent, контроль естественности. Прямой вход МФА в стенде отсутствует. | [Веса Apache-2.0](https://huggingface.co/ESpeech/ESpeech-TTS-1_RL-V2), [F5-TTS MIT](https://github.com/SWivid/F5-TTS) |
+| MOSS-TTS Local v1.5, GGUF `9bfc4d5` | Текст, экспериментальный ввод /…/. Токенизация строки сама по себе подтверждает только часть L2. | [Модель](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5), [конверсия](https://huggingface.co/ilintar/moss-tts-local-gguf) и [openmoss 0.3.0](https://github.com/pwilkin/openmoss) под Apache-2.0 |
+| VoxCPM2, GGUF `169f64d` | Контроль естественности текста. Сторонний рантайм VoxGen для Vulkan. | [Веса](https://huggingface.co/openbmb/VoxCPM2) и [конверсия](https://huggingface.co/DennisHuang648/VoxCPM2-GGUF) под Apache-2.0. В [Cargo.toml](https://github.com/NullMagic2/VoxGen/blob/release_0.7.67/Cargo.toml) указаны MIT или Apache-2.0 и версия 0.7.55. [Релиз](https://github.com/NullMagic2/VoxGen/releases/tag/release_0.7.67) и запущенный сервер указывают 0.7.67. SHA-256 исполняемого файла сохранён в run.json. |
+
 ## IMS Toucan · основной кандидат для экспериментов с просодией
 
 | Компонент | Зафиксированная версия | Источник |

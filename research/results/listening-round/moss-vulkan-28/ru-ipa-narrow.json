@@ -1,0 +1,65 @@
+{
+  "case": {
+    "id": "ru-ipa-narrow",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "title": "Ручная русская МФА"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 21,
+    "server_rss_bytes": 10247741440,
+    "server_peak_working_set_bytes": 10299580416
+  },
+  "wav": "ru-ipa-narrow.wav",
+  "wav_sha256": "00a7af9519bcdadb467883f41abe2480e415ea55d9e1135f490d9957956b70ac",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 21.902122999999847,
+    "rtf": 3.2592444940475964
+  },
+  "metrics": {
+    "samples": 322560,
+    "duration_seconds": 6.72,
+    "rms_dbfs": -23.15586981454985,
+    "peak_dbfs": -9.945394728836979,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 223.27129738982086,
+      "p10_hz": 199.63491056892406,
+      "p90_hz": 257.07209535782414,
+      "voiced_frames": 315,
+      "total_frames": 668
+    },
+    "low_level_threshold_dbfs": -53.56516291750245,
+    "pause_duration_seconds": 3.0500000000000003,
+    "pauses": [
+      {
+        "start_seconds": 0.76,
+        "end_seconds": 0.87
+      },
+      {
+        "start_seconds": 1.76,
+        "end_seconds": 4.04
+      },
+      {
+        "start_seconds": 4.84,
+        "end_seconds": 5.5
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "/ˈmamə ˈmɨlə ˈramʊ/",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

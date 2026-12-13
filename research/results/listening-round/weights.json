@@ -1,0 +1,152 @@
+{
+  "charactr/vocos-mel-24khz": {
+    "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+    "files": {
+      "config.yaml": {
+        "bytes": 461,
+        "sha256": "da9033922f969a47f0c160010226919e59f27761fd5066f3828d46de6650b0fc",
+        "source": "local_file"
+      },
+      "pytorch_model.bin": {
+        "bytes": 54365991,
+        "sha256": "97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a",
+        "source": "verified_range_download"
+      }
+    }
+  },
+  "DennisHuang648/VoxCPM2-GGUF": {
+    "revision": "169f64d8b98bbaab1761e4ca3a83e6af653456cc",
+    "files": {
+      "VoxCPM2-BaseLM-Q8_0.gguf": {
+        "bytes": 1727309920,
+        "sha256": "0113177abd11303503bf0b705e1613ec5f0a8508cc74a7dfd0f99312b962a962",
+        "source": "verified_range_download"
+      },
+      "VoxCPM2-Acoustic-F16.gguf": {
+        "bytes": 1825096352,
+        "sha256": "5bde898488ad635ff55d24da53543768fa33d5e5cdc538ce190e5ef831038e85",
+        "source": "verified_range_download"
+      }
+    }
+  },
+  "ESpeech/ESpeech-TTS-1_RL-V2": {
+    "revision": "f582b6e5897fe8a5835059405a8439d13bdf7684",
+    "files": {
+      "espeech_tts_rlv2.pt": {
+        "bytes": 2697096939,
+        "sha256": "2422df03cd4e939411edae06ab063b89340f70a6dee8cdeab812c4add1bdaa6c",
+        "source": "verified_range_download"
+      },
+      "vocab.txt": {
+        "bytes": 13800,
+        "sha256": "2a05f992e00af9b0bd3800a8d23e78d520dbd705284ed2eedb5f4bd29398fa3c",
+        "source": "local_file"
+      }
+    }
+  },
+  "herimor/voxtream3": {
+    "revision": "80b7ba4b2f63a97942408ba07ededdefe1b30f6b",
+    "files": {
+      "model.safetensors": {
+        "bytes": 945527960,
+        "sha256": "3f28537619b3356c561407e9871a8b28caf67b50ea0c147673c5604168d865bb",
+        "source": "verified_range_download"
+      },
+      "config.json": {
+        "bytes": 2181,
+        "sha256": "4e7f879c067ed500440f3212bccf9246603821f899eb381a87182e5b90c2ebe8",
+        "source": "local_file"
+      },
+      "phoneme_vocab.json": {
+        "bytes": 2565,
+        "sha256": "d43e2519bf51d76633ed1761e21bf6948a59abd568b44996590deee921c94eb5",
+        "source": "local_file"
+      }
+    }
+  },
+  "ilintar/moss-tts-local-gguf": {
+    "revision": "9bfc4d52c9b2e8ee61c12384cbe606212bc743f7",
+    "files": {
+      "moss-tts-local-1.5-q8_0.extras.gguf": {
+        "bytes": 4462667968,
+        "sha256": "687fec93e8e3a2bcc4c973444cbec41f88387bd1f297678dde093324e03090e6",
+        "source": "verified_range_download"
+      },
+      "moss-tts-local-1.5-q8_0.gguf": {
+        "bytes": 4645051104,
+        "sha256": "71d19fe18e443749b72cdb1ab0575797676017393d37eaef6898eb791bba4069",
+        "source": "verified_range_download"
+      }
+    }
+  },
+  "Qwen/Qwen3-TTS-12Hz-0.6B-Base": {
+    "revision": "5d83992436eae1d760afd27aff78a71d676296fc",
+    "files": {
+      "config.json": {
+        "bytes": 4494,
+        "sha256": "2e714c787c8edb98b05432685cddb634add2de4d4e645f653d68251ef72ba011",
+        "source": "local_file"
+      },
+      "generation_config.json": {
+        "bytes": 245,
+        "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+        "source": "local_file"
+      },
+      "merges.txt": {
+        "bytes": 1671839,
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "source": "local_file"
+      },
+      "model.safetensors": {
+        "bytes": 1829344272,
+        "sha256": "180b3b10eb1c9f1b4db7806d5475bae3071c0243c299d49926bab1da3b6946f6",
+        "source": "verified_range_download"
+      },
+      "preprocessor_config.json": {
+        "bytes": 127,
+        "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+        "source": "local_file"
+      },
+      "speech_tokenizer/config.json": {
+        "bytes": 2336,
+        "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+        "source": "local_file"
+      },
+      "speech_tokenizer/configuration.json": {
+        "bytes": 76,
+        "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+        "source": "local_file"
+      },
+      "speech_tokenizer/model.safetensors": {
+        "bytes": 682293092,
+        "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+        "source": "verified_range_download"
+      },
+      "speech_tokenizer/preprocessor_config.json": {
+        "bytes": 234,
+        "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+        "source": "local_file"
+      },
+      "tokenizer_config.json": {
+        "bytes": 7344,
+        "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+        "source": "local_file"
+      },
+      "vocab.json": {
+        "bytes": 2776833,
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "source": "local_file"
+      }
+    }
+  },
+  "kyutai/moshiko-pytorch-bf16": {
+    "revision": "2bfc9ae6e89079a5cc7ed2a68436010d91a3d289",
+    "files": {
+      "tokenizer-e351c8d8-checkpoint125.safetensors": {
+        "bytes": 384644900,
+        "sha256": "09b782f0629851a271227fb9d36db65c041790365f11bbe5d3d59369cf863f50",
+        "source": "local_file"
+      }
+    }
+  }
+}

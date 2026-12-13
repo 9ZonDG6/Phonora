@@ -1,0 +1,59 @@
+{
+  "case": {
+    "id": "ru-question",
+    "mode": "text",
+    "input": "Ты уже дома?",
+    "expected": "[tɨ ʊˈʐɛ ˈdomə] с вопросительной интонацией",
+    "title": "Вопрос"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan",
+  "dtype": "q8_0-f16",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4660,
+    "gpu_samples": 14,
+    "server_rss_bytes": 143302656,
+    "server_peak_working_set_bytes": 2220535808
+  },
+  "wav": "ru-question.wav",
+  "wav_sha256": "3bffc565c7d3090c9f6cc40b9f9c0646bd2bd0982ce43c8b284bfa9f9482bef4",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 14.145794799999749,
+    "rtf": 12.630173928571203
+  },
+  "metrics": {
+    "samples": 53760,
+    "duration_seconds": 1.12,
+    "rms_dbfs": -17.53111059792008,
+    "peak_dbfs": -5.537086003116066,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 212.40172519483178,
+      "p10_hz": 182.5233834216268,
+      "p90_hz": 262.64082495414004,
+      "voiced_frames": 67,
+      "total_frames": 107
+    },
+    "low_level_threshold_dbfs": -49.88808908758983,
+    "pause_duration_seconds": 0.16,
+    "pauses": [
+      {
+        "start_seconds": 0.09,
+        "end_seconds": 0.25
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "input": "Ты уже дома?",
+    "clone_mode": "reference",
+    "seed": 42,
+    "response_format": "wav",
+    "max_steps": 120,
+    "speed_percent": 100,
+    "gain": 1.0,
+    "pitch_semitones": 0.0
+  }
+}

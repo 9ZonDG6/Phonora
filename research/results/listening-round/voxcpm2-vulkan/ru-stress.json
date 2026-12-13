@@ -1,0 +1,67 @@
+{
+  "case": {
+    "id": "ru-stress",
+    "mode": "text",
+    "input": "Она позвонит и закажет свеклу и творог.",
+    "expected": "позвони́т, свёклу, творо́г или тво́рог",
+    "title": "Сложные ударения"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan",
+  "dtype": "q8_0-f16",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4660,
+    "gpu_samples": 25,
+    "server_rss_bytes": 143441920,
+    "server_peak_working_set_bytes": 2220535808
+  },
+  "wav": "ru-stress.wav",
+  "wav_sha256": "7fe2e89969c973a6280c91d4657427321662d36668c76b84a5d7430c746533f5",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 25.75228150000021,
+    "rtf": 7.315989062500059
+  },
+  "metrics": {
+    "samples": 168960,
+    "duration_seconds": 3.52,
+    "rms_dbfs": -25.439905257676973,
+    "peak_dbfs": -10.359973160555203,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 207.87672931620747,
+      "p10_hz": 177.16772758344223,
+      "p90_hz": 236.98575279089408,
+      "voiced_frames": 171,
+      "total_frames": 348
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0.81,
+    "pauses": [
+      {
+        "start_seconds": 0.13,
+        "end_seconds": 0.25
+      },
+      {
+        "start_seconds": 0.88,
+        "end_seconds": 1.45
+      },
+      {
+        "start_seconds": 2.62,
+        "end_seconds": 2.74
+      }
+    ],
+    "channels": 1
+  },
+  "parameters": {
+    "input": "Она позвонит и закажет свеклу и творог.",
+    "clone_mode": "reference",
+    "seed": 42,
+    "response_format": "wav",
+    "max_steps": 120,
+    "speed_percent": 100,
+    "gain": 1.0,
+    "pitch_semitones": 0.0
+  }
+}

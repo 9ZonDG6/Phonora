@@ -1,0 +1,178 @@
+{
+  "case": {
+    "id": "ru-ipa-narrow",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "title": "Ручная русская МФА"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "wav": "ru-ipa-narrow.wav",
+  "wav_sha256": "c89ea2cbed8f1be4d92ca4b5d435dad1ed09ea66967be4e1bc8f531548404ce4",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 1.9416744000000108,
+    "rtf": 1.1557585714285779
+  },
+  "metrics": {
+    "samples": 40320,
+    "duration_seconds": 1.68,
+    "rms_dbfs": -25.964797529479014,
+    "peak_dbfs": -2.757046177015972,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 140.9525679898946,
+      "p10_hz": 118.93362622581151,
+      "p90_hz": 471.5246483984398,
+      "voiced_frames": 53,
+      "total_frames": 164
+    },
+    "low_level_threshold_dbfs": -51.086153087351825,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "ru",
+    "manual_ipa_bypass": true,
+    "phone_inputs": [
+      [
+        "m",
+        "ˊa",
+        "m",
+        "ə"
+      ],
+      [
+        "m",
+        "ˊɨ",
+        "l",
+        "ə"
+      ],
+      [
+        "r",
+        "ˊa",
+        "m",
+        "ʊ"
+      ]
+    ],
+    "phone_rows": [
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        91,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        39,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        44,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "resources": {
+    "process_rss_bytes": 5841092608,
+    "process_peak_working_set_bytes": 5842419712,
+    "torch_peak_allocated_bytes": 1751934976,
+    "torch_peak_reserved_bytes": 1904214016
+  }
+}

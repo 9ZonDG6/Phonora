@@ -1,0 +1,52 @@
+{
+  "case": {
+    "id": "ipa-click",
+    "mode": "ipa",
+    "input": "[ǃa]",
+    "language": "ru",
+    "expected": "Альвеолярный щёлкающий согласный перед [a]."
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 6,
+    "server_rss_bytes": 10421760000,
+    "server_peak_working_set_bytes": 10437537792
+  },
+  "wav": "ipa-click.wav",
+  "wav_sha256": "33e77c3654a3dbd6b6de0fa42f49929fba4026a9fb5dc3fae8671ebfcb4e3883",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 5.626698000000033,
+    "rtf": 7.81485833333338
+  },
+  "metrics": {
+    "samples": 34560,
+    "duration_seconds": 0.72,
+    "rms_dbfs": -19.807814224363028,
+    "peak_dbfs": -2.735046214525563,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 221.7749854746768,
+      "p10_hz": 169.8894172240963,
+      "p90_hz": 258.49028077784845,
+      "voiced_frames": 31,
+      "total_frames": 67
+    },
+    "low_level_threshold_dbfs": -50.00755557135648,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "/ǃa/",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

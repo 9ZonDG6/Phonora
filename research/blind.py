@@ -2,6 +2,7 @@
 
 import argparse
 from functools import partial
+import hashlib
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
@@ -33,6 +34,10 @@ def build(output, sources):
     import soundfile as sf
 
     cases = read(CORPUS)["cases"]
+    if len({s.name for s in sources}) != len(sources):
+        raise ValueError("Повторный источник в одном сравнении")
+    if any((output / name).exists() for name in ("scores.json", "key.json")):
+        raise FileExistsError("Для новой жеребьёвки нужен отдельный каталог без оценок и ключа")
     public = output / "public"
     public.mkdir(parents=True, exist_ok=False)
     index = []
@@ -53,6 +58,10 @@ def build(output, sources):
                 failures.append([case["id"], directory.name, data.get("error", data["status"])])
                 continue
             source = directory / data["wav"]
+            with source.open("rb") as stream:
+                checksum = hashlib.file_digest(stream, "sha256").hexdigest()
+            if checksum != data["wav_sha256"]:
+                raise ValueError(f"Контрольная сумма WAV не совпадает с JSON: {source}")
             audio, rate = sf.read(source, dtype="float32")
             span = None
             if previous and "reuse_segment_from" in case:
@@ -66,7 +75,7 @@ def build(output, sources):
                 if span is None:
                     raise ValueError(f"Не найдено точное предложение в {metadata}")
                 audio = audio[slice(*span)]
-            elif data["case"]["input"] != case["input"]:
+            elif (data["case"]["input"], data["case"]["mode"]) != (case["input"], case["mode"]):
                 raise ValueError(f"Вход не совпадает с корпусом: {metadata}")
             if audio.dtype.kind != "f" or not audio.size or not np.isfinite(audio).all():
                 raise ValueError(f"Ожидался непустой float WAV с конечными значениями: {source}")
@@ -75,19 +84,20 @@ def build(output, sources):
             rms = float(np.sqrt(np.mean(audio.astype(np.float64) ** 2)))
             if rms == 0:
                 raise ValueError(f"Пустой сигнал: {source}")
-            clips.append((directory.name, source, span, rate, audio, 10 ** (-23 / 20) / rms))
+            clips.append((directory.name, source, span, rate, audio, 10 ** (-23 / 20) / rms, checksum))
         if len(clips) < 2:
             continue
         rng.shuffle(clips)
-        peak = max(float(np.max(np.abs(wave))) * gain for _, _, _, _, wave, gain in clips)
+        peak = max(float(np.max(np.abs(wave))) * gain for _, _, _, _, wave, gain, _ in clips)
         headroom = min(1.0, 0.999 / peak)
         variants = []
-        for n, (model, path, span, rate, audio, gain) in enumerate(clips, 1):
+        for n, (model, path, span, rate, audio, gain, checksum) in enumerate(clips, 1):
             label = chr(64 + n)
             clip = f"{case['id']}-{label}"
             gain *= headroom
             wavfile.write(public / f"{clip}.wav", rate, np.rint(audio * gain * 32767).astype(np.int16))
-            key[clip] = {"engine": model, "wav": path.as_posix(), "sample_slice": span, "gain": gain}
+            key[clip] = {"engine": model, "wav": path.as_posix(), "wav_sha256": checksum,
+                         "sample_slice": span, "gain": gain}
             variants.append({"label": label, "id": clip})
         index.append({"title": case["title"], "input": case["input"], "variants": variants})
     if not index:
@@ -104,11 +114,15 @@ class Listener(SimpleHTTPRequestHandler):
         self.scores = pack / "scores.json"
         super().__init__(*args, directory=str(pack / "public"), **kwargs)
 
+    def end_headers(self):
+        # A previous pack served on the same port may reuse the same clip names.
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
     def reply(self, body, content_type):
         self.send_response(200)
         self.send_header("Content-Type", content_type)
         self.send_header("Content-Length", str(len(body)))
-        self.send_header("Cache-Control", "no-store")
         self.end_headers()
         self.wfile.write(body)
 

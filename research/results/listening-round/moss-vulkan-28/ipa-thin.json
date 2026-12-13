@@ -1,0 +1,65 @@
+{
+  "case": {
+    "id": "ipa-thin",
+    "mode": "ipa",
+    "input": "[θɪn]",
+    "expected": "Английское thin с начальным [θ]",
+    "title": "МФА вне русского"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 15,
+    "server_rss_bytes": 10248060928,
+    "server_peak_working_set_bytes": 10299580416
+  },
+  "wav": "ipa-thin.wav",
+  "wav_sha256": "d0cd5252bcf0c25257af68a8030d679e5f9d9399ae0f94a4f0384455556eea5d",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 15.202970899999855,
+    "rtf": 3.5856063443395882
+  },
+  "metrics": {
+    "samples": 203520,
+    "duration_seconds": 4.24,
+    "rms_dbfs": -19.32766704695611,
+    "peak_dbfs": -4.15608332285594,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 241.2100503502292,
+      "p10_hz": 205.05998976734423,
+      "p90_hz": 306.1127841093556,
+      "voiced_frames": 245,
+      "total_frames": 420
+    },
+    "low_level_threshold_dbfs": -51.79127419121464,
+    "pause_duration_seconds": 1.02,
+    "pauses": [
+      {
+        "start_seconds": 0.54,
+        "end_seconds": 0.92
+      },
+      {
+        "start_seconds": 1.89,
+        "end_seconds": 2.34
+      },
+      {
+        "start_seconds": 3.48,
+        "end_seconds": 3.67
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "/θɪn/",
+    "language": "en",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "engine": "voxcpm2",
+  "reference": {
+    "file_name": "ru/female.flac",
+    "language": "ru",
+    "language_name": "Russian",
+    "gender": "female",
+    "gender_by": "source",
+    "text": "Причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановление зданий после урагана Катрина, который некоторые фискальные консерваторы в шутку назвали \"новоорлеанской сделкой Буша\".",
+    "duration": 16.7,
+    "speech_duration": 15.2,
+    "sample_rate": 24000,
+    "dnsmos_ovr": 3.498,
+    "dnsmos_sig": 3.711,
+    "dnsmos_bak": 4.215,
+    "gender_prob": 0.9896,
+    "source": "fleurs_r",
+    "source_locale": "ru_ru",
+    "source_split": "test",
+    "source_id": "10015465823387918619",
+    "source_license": "cc-by-4.0",
+    "repo": "herimor/voxtream3-prompts",
+    "revision": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+    "sha256": "ca525795d3d2e26d8625f0a8a3221d15257c65a62d13e2a0eb87be0883e4a6a7"
+  },
+  "corpus": "listening-corpus.json",
+  "corpus_sha256": "822747692da30d091e5367544db135f1755db0396caaf79be91958252e21e58d",
+  "adapter_sha256": "01e2dce6eeb06817f9cf053cd60308d5a37d79b77a2a1ec6a99f51a0df296785",
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.9",
+    "ram_total_bytes": 17102303232,
+    "packages": {
+      "numpy": "1.26.4",
+      "soundfile": "0.14.0",
+      "requests": "2.34.2",
+      "psutil": "7.0.0",
+      "praat-parselmouth": "0.4.6"
+    },
+    "server_command": [
+      "voxgen.exe",
+      "--server",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8773",
+      "--mode",
+      "normal",
+      "--gpu",
+      "0",
+      "--base-lm",
+      ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-BaseLM-Q8_0.gguf",
+      "--acoustic",
+      ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-Acoustic-F16.gguf",
+      "--max-context",
+      "1024"
+    ],
+    "server_sha256": "55f91ad101474a48958c29041412e2f04a1f9be7e16383c6eec9784d1763b2d1",
+    "dtype": "q8_0-f16",
+    "device": "vulkan"
+  },
+  "model": {
+    "repo": "openbmb/VoxCPM2",
+    "runtime": "VoxGen 0.7.67",
+    "server": {
+      "benchmark_profile": false,
+      "default_gain": 1.0,
+      "engine": "VoxGen",
+      "execution": {
+        "active_mode": "normal",
+        "default_mode": "normal",
+        "supported_modes": [
+          {
+            "description": "portable Vulkan compute path",
+            "id": "normal",
+            "label": "Normal"
+          },
+          {
+            "description": "RX 7900 XTX stream-safe tuned Vulkan path",
+            "id": "xtx7900",
+            "label": "XTX 7900"
+          }
+        ]
+      },
+      "gpu_profile": false,
+      "iteration": 7,
+      "managed_prosody": {
+        "automatic_continuity": {
+          "boundaries": [
+            "continuous",
+            "hard_cut"
+          ],
+          "boundary_semantics": {
+            "continuous": "preserve-style-intensity-and-pace-continuity-from-the-last-successful-state",
+            "hard_cut": "style-may-cut-intensity-and-pace-still-smooth"
+          },
+          "default_boundary": "continuous",
+          "enabled": true,
+          "explicit_transition_api": false,
+          "max_active_sessions": 256,
+          "pace": {
+            "continuity_playback_speed_requirement": 100.0,
+            "default_percent": 100.0,
+            "max_advance_per_phrase_percent_points": 45.0,
+            "max_percent": 200.0,
+            "min_percent": 50.0,
+            "realization": "single-pass-prosody-conditioning-not-midstream-wsola",
+            "suppress_delta_below_percent_points": 5.0
+          },
+          "request_model": "destination-only",
+          "reset_endpoint": "/v1/audio/continuity/reset",
+          "single_pass_synthesis": true,
+          "speaker_conditioning_scoped": true,
+          "state_commit": "successful-synthesis-only",
+          "state_ttl_seconds": 1800,
+          "waveform_crossfade": false
+        },
+        "custom_controls_preserved": true,
+        "default_intensity": "normal",
+        "default_profile": "neutral",
+        "intensities": [
+          "subtle",
+          "normal",
+          "strong"
+        ],
+        "managed_cfg_guidance": {
+          "angry_delta": 0.0,
+          "concerned_delta": 0.1,
+          "excited_delta": 0.0,
+          "explicit_cfg_preserved": true,
+          "gentle_normal_strong_delta": 0.15,
+          "gentle_subtle_delta": 0.1,
+          "sad_delta": 0.1,
+          "serious_normal_strong_delta": 0.1,
+          "serious_subtle_delta": 0.05,
+          "subtle_cheerful_delta": 0.1,
+          "warm_delta": 0.2,
+          "whisper_delta": 0.1
+        },
+        "profile_semantics": {
+          "angry": "controlled-cold-anger-tension-timing-not-loudness",
+          "cheerful": "positive-upbeat-audible-smile-with-conversational-loudness",
+          "concerned": "attentive-alertness-to-caring-reassurance",
+          "excited": "high-arousal-positive-engagement-not-surprise-with-local-release",
+          "gentle": "low-vocal-effort-low-projection-emotion-preserving",
+          "neutral": "natural-linguistic-prosody-without-imposed-affect-not-flatness",
+          "sad": "low-arousal-lower-narrower-softer-slower-not-grief-or-sleepiness",
+          "serious": "committed-attentional-stance-not-forced-low-pitch",
+          "warm": "low-arousal-affiliative-tender",
+          "whisper": "low-effort-near-whisper-airflow-reduced-periodic-voicing"
+        },
+        "profiles": [
+          "neutral",
+          "warm",
+          "cheerful",
+          "excited",
+          "concerned",
+          "angry",
+          "gentle",
+          "whisper",
+          "serious",
+          "sad"
+        ],
+        "short_utterance_guard": true,
+        "subtle_positive_cue_floor": true,
+        "version": 12
+      },
+      "mode": "normal",
+      "model": {
+        "acoustic": ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-Acoustic-F16.gguf",
+        "base_format": "q8_0",
+        "base_lm": ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-BaseLM-Q8_0.gguf",
+        "gpu": {
+          "index": 0,
+          "name": "NVIDIA GeForce GTX 1660 SUPER"
+        },
+        "loaded": true,
+        "loading": false,
+        "max_context": 1024,
+        "mode": "normal",
+        "runtime": {
+          "acoustic": {
+            "alignment": 32,
+            "data_offset": 42976,
+            "dtype_counts": {
+              "F16": 492,
+              "F32": 67
+            },
+            "file_bytes": 1825096352,
+            "metadata": {
+              "general.architecture": "voxcpm-acoustic",
+              "voxcpm.audiovae.cond_type": "scale_bias",
+              "voxcpm.audiovae.decoder_dim": "2048",
+              "voxcpm.audiovae.encoder_dim": "128",
+              "voxcpm.audiovae.latent_dim": "64",
+              "voxcpm.audiovae.out_sample_rate": "48000",
+              "voxcpm.audiovae.sample_rate": "16000",
+              "voxcpm.cfm.cfg_rate": "2",
+              "voxcpm.cfm.sigma_min": "0.000001",
+              "voxcpm.feat_dim": "64",
+              "voxcpm.fsq.latent_dim": "512",
+              "voxcpm.fsq.scale": "9",
+              "voxcpm.locdit.n_embd": "1024",
+              "voxcpm.locdit.n_layer": "12",
+              "voxcpm.locenc.n_embd": "1024",
+              "voxcpm.locenc.n_layer": "12",
+              "voxcpm.model_version": "2",
+              "voxcpm.patch_size": "4",
+              "voxcpm.residual_lm.n_embd": "2048",
+              "voxcpm.residual_lm.n_layer": "8",
+              "voxcpm.residual_lm.no_rope": "true"
+            },
+            "metadata_count": 25,
+            "path": ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-Acoustic-F16.gguf",
+            "tensor_bytes": 1825053320,
+            "tensor_count": 559,
+            "version": 3
+          },
+          "audio_vae": {
+            "config": {
+              "cond_type": "scale_bias",
+              "decoder_dim": 2048,
+              "decoder_hop": 1920,
+              "decoder_rates": [
+                8,
+                6,
+                5,
+                2,
+                2,
+                2
+              ],
+              "decoder_sr_bucket": 3,
+              "depthwise": true,
+              "encoder_dim": 128,
+              "encoder_hop": 640,
+              "encoder_rates": [
+                2,
+                5,
+                8,
+                8
+              ],
+              "input_samples_per_patch": 2560,
+              "latent_dim": 64,
+              "out_sample_rate": 48000,
+              "output_samples_per_patch": 7680,
+              "patch_size": 4,
+              "sample_rate": 16000,
+              "sr_bin_boundaries": [
+                20000,
+                30000,
+                40000
+              ]
+            },
+            "ready": true,
+            "scratch_bytes": 0
+          },
+          "audiovae_decoder_ready": true,
+          "audiovae_encoder_ready": true,
+          "base_format": "q8_0",
+          "base_lm": {
+            "alignment": 32,
+            "data_offset": 3415648,
+            "dtype_counts": {
+              "F32": 59,
+              "Q8_0": 198
+            },
+            "file_bytes": 1727309920,
+            "metadata": {
+              "general.architecture": "minicpm4",
+              "general.file_type": "7",
+              "general.quantization_version": "2",
+              "minicpm4.attention.head_count": "16",
+              "minicpm4.attention.head_count_kv": "2",
+              "minicpm4.attention.key_length": "128",
+              "minicpm4.attention.layer_norm_rms_epsilon": "0.00001",
+              "minicpm4.attention.value_length": "128",
+              "minicpm4.block_count": "28",
+              "minicpm4.context_length": "32768",
+              "minicpm4.embedding_length": "2048",
+              "minicpm4.embedding_scale": "0",
+              "minicpm4.feed_forward_length": "6144",
+              "minicpm4.logit_scale": "0.125",
+              "minicpm4.residual_scale": "0",
+              "minicpm4.rope.dimension_count": "128",
+              "minicpm4.rope.freq_base": "10000",
+              "minicpm4.rope.scaling.finetuned": "true",
+              "minicpm4.rope.scaling.original_context_length": "32768",
+              "minicpm4.rope.scaling.type": "longrope",
+              "minicpm4.vocab_size": "73448",
+              "tokenizer.chat_template": "{% for message in messages %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+              "tokenizer.ggml.add_bos_token": "true",
+              "tokenizer.ggml.add_eos_token": "false",
+              "tokenizer.ggml.bos_token_id": "1",
+              "tokenizer.ggml.eos_token_id": "73440",
+              "tokenizer.ggml.model": "llama",
+              "tokenizer.ggml.pre": "default",
+              "tokenizer.ggml.unknown_token_id": "0"
+            },
+            "metadata_count": 33,
+            "path": ".e0\\listening-weights\\DennisHuang648--VoxCPM2-GGUF\\169f64d8b98bbaab1761e4ca3a83e6af653456cc\\VoxCPM2-BaseLM-Q8_0.gguf",
+            "tensor_bytes": 1723894272,
+            "tensor_count": 257,
+            "version": 3
+          },
+          "baselm": {
+            "config": {
+              "active_context_length": 1024,
+              "architecture": "minicpm4",
+              "block_count": 28,
+              "context_length": 32768,
+              "embedding_length": 2048,
+              "embedding_scale": 0.0,
+              "feed_forward_length": 6144,
+              "head_count": 16,
+              "head_count_kv": 2,
+              "head_dim": 128,
+              "kv_dim": 256,
+              "logit_scale": 0.125,
+              "output_tensor": "output.weight",
+              "residual_scale": 0.0,
+              "rms_epsilon": 9.999999747378752e-06,
+              "rope_dimension_count": 128,
+              "rope_original_context_length": 32768,
+              "rope_scaling_type": "longrope",
+              "rope_theta": 10000.0,
+              "tied_output": false,
+              "vocab_size": 73448
+            },
+            "position": 0,
+            "ready": true
+          },
+          "baselm_inference_ready": true,
+          "cfm_solver_ready": true,
+          "engine": "VoxGen",
+          "execution_mode": "normal",
+          "fsq_inference_ready": true,
+          "gpu": {
+            "api_version": "1.4.357",
+            "compute_full_subgroups": true,
+            "compute_queue_family": 0,
+            "cooperative_matrix": false,
+            "cooperative_matrix_16x16x16_f16_f32": false,
+            "device_id": 8644,
+            "device_type": "DISCRETE_GPU",
+            "driver_version": 2604679168,
+            "index": 0,
+            "local_heap_bytes": 6480199680,
+            "max_compute_work_group_count_x": 2147483647,
+            "max_storage_buffer_range": 4294967295,
+            "max_subgroup_size": 32,
+            "min_subgroup_size": 32,
+            "name": "NVIDIA GeForce GTX 1660 SUPER",
+            "required_subgroup_size_compute": true,
+            "shader_float16": true,
+            "storage_buffer_16bit": true,
+            "subgroup_arithmetic": true,
+            "subgroup_size": 32,
+            "subgroup_size_control": true,
+            "timestamp_period_ns": 1.0,
+            "timestamp_valid_bits": 64,
+            "vendor_id": 4318
+          },
+          "gpu_profile": {
+            "enabled": false,
+            "timings": {}
+          },
+          "implementation_iteration": 7,
+          "latent_conditioning_ready": true,
+          "local": {
+            "config": {
+              "cfm_cfg_rate": 2.0,
+              "cfm_sigma_min": 9.999999974752427e-07,
+              "feat_dim": 64,
+              "feed_forward_length": 4096,
+              "head_count": 16,
+              "head_count_kv": 2,
+              "head_dim": 128,
+              "kv_dim": 256,
+              "locdit_hidden": 1024,
+              "locdit_layers": 12,
+              "locdit_tokens": 11,
+              "locenc_hidden": 1024,
+              "locenc_layers": 12,
+              "locenc_tokens": 5,
+              "patch_size": 4,
+              "q_dim": 2048,
+              "rms_epsilon": 9.999999747378752e-06,
+              "rope_theta": 10000.0
+            },
+            "ready": true
+          },
+          "locdit_estimator_ready": true,
+          "locenc_inference_ready": true,
+          "memory": {
+            "acoustic_allocated_bytes": 1833634504,
+            "acoustic_gguf_data_bytes": 1825053376,
+            "audiovae_dynamic_scratch_bytes": 0,
+            "baselm_allocated_bytes": 1753681312,
+            "baselm_gguf_data_bytes": 1723894272,
+            "baselm_kv_cache_bytes": 29360128,
+            "device_local_heap_bytes": 6480199680,
+            "local_allocated_bytes": 784960,
+            "residual_kv_cache_bytes": 8388608,
+            "total_allocated_bytes": 3588100776
+          },
+          "no_cpu_fallback": true,
+          "profile": {
+            "stages_ms": {
+              "audiovae_gpu_init": 13.3696,
+              "baselm_gpu_init": 31073.9901,
+              "gguf_acoustic_index": 31.948400000000003,
+              "gguf_baselm_index": 114.47630000000001,
+              "locenc_locdit_gpu_init": 193.94400000000002,
+              "residual_fsq_gpu_init": 28677.8231,
+              "vulkan_init": 137.5867
+            }
+          },
+          "residual_fsq": {
+            "config": {
+              "active_context_length": 1024,
+              "architecture": "voxcpm-acoustic",
+              "embedding_length": 2048,
+              "feed_forward_length": 6144,
+              "fsq_latent_dim": 512,
+              "fsq_scale": 9.0,
+              "fusion_input_dim": 4096,
+              "head_count": 16,
+              "head_count_kv": 2,
+              "head_dim": 128,
+              "kv_dim": 256,
+              "model_version": 2.0,
+              "no_rope": true,
+              "residual_block_count": 8,
+              "residual_scale": 1.0,
+              "rms_epsilon": 9.999999747378752e-06
+            },
+            "ready": true,
+            "residual_position": 0
+          },
+          "residual_lm_inference_ready": true,
+          "speech_inference_ready": true,
+          "tokenizer": {
+            "add_bos": true,
+            "add_eos": false,
+            "bos_token_id": 1,
+            "cjk_split_entries": 19806,
+            "eos_token_id": 73440,
+            "merge_count": 104297,
+            "unk_token_id": 0,
+            "vocab_size": 73448
+          },
+          "wav_conditioning_ready": true
+        },
+        "speech_inference_ready": true
+      },
+      "model_loaded": true,
+      "model_loading": false,
+      "native_managed_prosody": true,
+      "native_playback_dsp": true,
+      "ok": true,
+      "output_audio": {
+        "non_streaming_formats": [
+          "wav",
+          "pcm",
+          "f32"
+        ],
+        "streaming": {
+          "bits_per_sample": 32,
+          "channels": 1,
+          "container": "wav",
+          "sample_format": "float32_le",
+          "sample_rate_hz": 48000
+        }
+      },
+      "pid": 13752,
+      "playback_dsp": {
+        "algorithm": "sinc+speech-wsola-ncc-confidence+peak-guard",
+        "internal_clipping": false,
+        "output_peak_guard": {
+          "enabled": true,
+          "sample_peak_ceiling": 0.9800000190734863,
+          "stream_release_ms": 250.0,
+          "uniform_offline_attenuation": true
+        },
+        "overlap_crossfade": "raised-cosine-amplitude-complementary",
+        "pitch_semitones": {
+          "default": 0.0,
+          "max": 12.0,
+          "min": -12.0
+        },
+        "speed_percent": {
+          "default": 100.0,
+          "max": 200.0,
+          "min": 50.0
+        },
+        "wsola_low_confidence_fallback": "predicted-analysis-position"
+      },
+      "sequence_synthesis": {
+        "cancellation": "sequence-level-request-id",
+        "continuity_commit": "after-successful-acoustic-run; coalesced-semantic-entries-commit-atomically-to-the-run-final-state",
+        "delivery": "progressive-pcm-continuous-sequence-writer",
+        "enabled": true,
+        "execution_compiler": "adjacent-compatible-steady-state-coalescing",
+        "interior_pause_realization": "none-short-normal-use-engine-control-guided-in-utterance-boundaries; long-forces-a-physical-run-boundary; terminal-pause-remains-engine-appended-silence",
+        "max_segments": 128,
+        "physical_run_semantics": "one-model-generation-per-compiled-acoustic-run",
+        "request_model": "ordered-semantic-plan-segments",
+        "segment_semantics": "ordered-semantic-plan-entries; compatible-steady-state-neighbors-may-share-one-acoustic-generation-run",
+        "stream_endpoint": "/v1/audio/speech/sequence/stream",
+        "transport": "single-http-stream"
+      },
+      "speech_inference_ready": true,
+      "speech_request": {
+        "constraints": {
+          "cfg_value": {
+            "finite": true
+          },
+          "gain": {
+            "finite": true,
+            "min": 0.0
+          },
+          "inference_timesteps": {
+            "min": 1
+          },
+          "max_steps": {
+            "min": 1
+          },
+          "min_steps": {
+            "min": 0
+          },
+          "streaming_prefix_len": {
+            "min": 1
+          },
+          "sway_sampling_coef": {
+            "finite": true
+          },
+          "temperature": {
+            "finite": true,
+            "min": 0.0
+          }
+        },
+        "defaults": {
+          "cfg_zero_star": true,
+          "clone_mode": "auto",
+          "gain": 1.0,
+          "inference_timesteps": 10,
+          "max_steps": 200,
+          "min_steps": 2,
+          "pause_after": "none",
+          "response_format": "wav",
+          "seed_policy": "random-per-request-when-omitted",
+          "streaming_prefix_len": 6,
+          "sway_sampling_coef": 1.0,
+          "temperature": 1.0
+        }
+      },
+      "streaming_enabled": false,
+      "trailing_pause": {
+        "default": "none",
+        "field": "pause_after",
+        "realization": "engine-owned-trailing-silence-after-successful-synthesis",
+        "semantics": {
+          "long": "deliberate paragraph-or-turn-level phrase-separation pause",
+          "none": "no additional engine-appended silence after the synthesized phrase",
+          "normal": "ordinary sentence-level phrase-separation pause",
+          "short": "brief phrase-separation pause"
+        },
+        "values": [
+          "none",
+          "short",
+          "normal",
+          "long"
+        ]
+      },
+      "version": "0.7.67",
+      "xtx_coopmat": false
+    },
+    "gguf_repo": "DennisHuang648/VoxCPM2-GGUF",
+    "gguf_revision": "169f64d8b98bbaab1761e4ca3a83e6af653456cc",
+    "manifest_sha256": {
+      "VoxCPM2-BaseLM-Q8_0.gguf": "0113177abd11303503bf0b705e1613ec5f0a8508cc74a7dfd0f99312b962a962",
+      "VoxCPM2-Acoustic-F16.gguf": "5bde898488ad635ff55d24da53543768fa33d5e5cdc538ce190e5ef831038e85"
+    }
+  },
+  "outcomes": {
+    "ru-conversational": "ok",
+    "ru-long-sentence": "ok",
+    "ru-question": "ok",
+    "ru-emotion": "ok",
+    "ru-stress": "ok",
+    "ru-ipa-narrow": "unsupported",
+    "ipa-thin": "unsupported"
+  },
+  "client_setup_seconds": 0.03730809999979101,
+  "server_start_to_first_health_upper_bound_seconds": 60.797164
+}

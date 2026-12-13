@@ -1,0 +1,84 @@
+{
+  "case": {
+    "id": "ipa-thin",
+    "mode": "ipa",
+    "input": "[θɪn]",
+    "expected": "Английское thin с начальным [θ]",
+    "title": "МФА вне русского"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "cuda:0",
+  "dtype": "float16",
+  "wav": "ipa-thin.wav",
+  "wav_sha256": "c6d8f64598c1954e6d872ab4b6573f07a0277bb7cd578520412bfb0b29960fb5",
+  "sample_rate": 24000,
+  "timings": {
+    "inference_seconds": 1.1048021000001427,
+    "rtf": 1.9728608928573974
+  },
+  "metrics": {
+    "samples": 13440,
+    "duration_seconds": 0.56,
+    "rms_dbfs": -39.25102533385772,
+    "peak_dbfs": -20.168081250647845,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 452.86951204148477,
+      "p10_hz": 450.39380467021505,
+      "p90_hz": 465.43117511545887,
+      "voiced_frames": 5,
+      "total_frames": 51
+    },
+    "low_level_threshold_dbfs": -55.0,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 1
+  },
+  "parameters": {
+    "language": "en",
+    "manual_ipa_bypass": true,
+    "phone_inputs": [
+      [
+        "θ",
+        "ɪ",
+        "n"
+      ]
+    ],
+    "phone_rows": [
+      [
+        64,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "resources": {
+    "process_rss_bytes": 5841117184,
+    "process_peak_working_set_bytes": 5842419712,
+    "torch_peak_allocated_bytes": 1751933952,
+    "torch_peak_reserved_bytes": 1904214016
+  }
+}

@@ -22,6 +22,9 @@
   nav button { display: block; width: 100%; text-align: left; margin: 8px 0; }
   #input { font-size: 1.2rem; min-height: 3rem; overflow-wrap: anywhere; }
   #variants { display:flex; flex-wrap:wrap; gap: 8px; }
+  #variants button { min-width: 46px; }
+  #variants button[data-rated=true] { box-shadow: inset 0 -3px #76bd92; }
+  #examples span { display:block; font-size: .82rem; opacity:.82; margin-top:3px; }
   audio { width: 100%; margin: 15px 0 9px; }
   .controls, .save { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
   .rating { display: grid; grid-template-columns: 1fr 90px; gap: 10px; align-items:center; }
@@ -41,12 +44,13 @@
       <p id="input"></p>
       <div id="variants" aria-label="Варианты одного примера"></div>
       <audio id="audio" controls preload="metadata"></audio>
-      <div class="controls"><button id="replay" type="button">С начала</button><small>Буквы перемешаны отдельно для каждого примера.</small></div>
+      <div class="controls"><button id="replay" type="button">С начала</button><label><input id="autoplay" type="checkbox" checked> Слушать при переключении варианта</label></div>
+      <p class="hint"><small>Буквы перемешаны заново для каждой реплики. Зелёная черта отмечает оценённую естественность.</small></p>
       <form>
         <p class="hint">От 1 до 5, где 5 — лучший результат. Если признак трудно оценить, пропустите его.</p>
         <div class="rating" id="ratings"></div>
         <label class="comment">Комментарий<textarea id="comment" maxlength="2500"></textarea></label>
-        <div class="save"><button id="save" type="submit">Сохранить оценку</button><span id="status" role="status"></span></div>
+        <div class="save"><button id="save" type="submit">Сохранить оценку</button><button type="button" id="next">Следующий вариант</button><span id="status" role="status"></span></div>
       </form>
     </section>
   </div>
@@ -86,8 +90,25 @@
   }
   function progress() {
     const total = cases.reduce((sum, item) => sum + item.variants.length, 0);
-    const rated = Object.values(scores).filter(item => item.ratings.naturalness !== null).length;
+    const hasRating = v => scores[v.id]?.ratings.naturalness != null;
+    let rated = 0;
+    cases.forEach((c, i) => {
+      const count = c.variants.filter(hasRating).length;
+      rated += count;
+      const detail = document.createElement('span');
+      detail.textContent = count + ' из ' + c.variants.length;
+      $('examples').children[i].replaceChildren(c.title, detail);
+    });
+    cases[selectedCase].variants.forEach((v, i) => {
+      $('variants').children[i].dataset.rated = hasRating(v);
+    });
     $('progress').textContent = `Естественность оценена у ${rated} из ${total} вариантов`;
+  }
+  function replay() {
+    audio.currentTime = 0;
+    audio.play().catch(error => {
+      if (error.name !== 'AbortError') $('status').textContent = 'Аудио не удалось воспроизвести.';
+    });
   }
   function show() {
     const item = cases[selectedCase];
@@ -95,7 +116,9 @@
     $('title').textContent = item.title;
     $('input').textContent = item.input;
     $('examples').replaceChildren(...cases.map((c, i) => button(c.title, i === selectedCase, () => change(i, 0))));
-    $('variants').replaceChildren(...item.variants.map((v, i) => button(v.label, i === selectedVariant, () => change(selectedCase, i))));
+    $('variants').replaceChildren(...item.variants.map((v, i) => button(v.label, i === selectedVariant,
+      () => i === selectedVariant ? replay() : change(selectedCase, i, true))));
+    $('next').disabled = selectedCase === cases.length - 1 && selectedVariant === item.variants.length - 1;
     audio.src = `/${current.id}.wav`;
     const saved = scores[current.id];
     $('comment').value = saved?.comment || '';
@@ -103,10 +126,14 @@
     $('status').textContent = saved ? 'Оценка сохранена' : '';
     progress();
   }
-  async function change(i, j) {
+  async function change(i, j, listen = false) {
     if (pending || i === selectedCase && j === selectedVariant) return;
     pending = true;
-    try { await save(false); selectedCase = i; selectedVariant = j; show(); }
+    try {
+      await save(false);
+      selectedCase = i; selectedVariant = j; show();
+      if (listen && $('autoplay').checked) replay();
+    }
     catch (error) { $('status').textContent = error.message; }
     finally { pending = false; }
   }
@@ -118,7 +145,12 @@
     catch (error) { $('status').textContent = error.message; }
     finally { pending = false; }
   });
-  $('replay').onclick = () => { audio.currentTime = 0; audio.play().catch(() => { $('status').textContent = 'Аудио не удалось воспроизвести.'; }); };
+  $('replay').onclick = replay;
+  $('next').onclick = () => {
+    if (!cases) return;
+    if (selectedVariant + 1 < cases[selectedCase].variants.length) change(selectedCase, selectedVariant + 1, true);
+    else if (selectedCase + 1 < cases.length) change(selectedCase + 1, 0, true);
+  };
   try {
     [cases, scores] = await Promise.all(['/index.json','/scores.json'].map(async url => {
       const response = await fetch(url);

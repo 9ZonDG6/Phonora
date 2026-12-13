@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "cases": [
+    {"id": "ipa-tin", "mode": "ipa", "input": "[tɪn]", "language": "en", "expected": "Сопоставить начальный [t] с [θ] из [θɪn] при одной языковой метке."},
+    {"id": "ipa-click", "mode": "ipa", "input": "[ǃa]", "language": "ru", "expected": "Альвеолярный щёлкающий согласный перед [a]."},
+    {"id": "ipa-ejective", "mode": "ipa", "input": "[kʼa]", "language": "ru", "expected": "Велярный абруптив перед [a]."},
+    {"id": "ipa-nasal-long", "mode": "ipa", "input": "[ãː]", "language": "ru", "expected": "Долгий назализованный гласный, исходная форма с комбинируемой тильдой."}
+  ]
+}

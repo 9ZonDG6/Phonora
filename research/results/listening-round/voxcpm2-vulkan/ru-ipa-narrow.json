@@ -1,0 +1,14 @@
+{
+  "case": {
+    "id": "ru-ipa-narrow",
+    "mode": "ipa",
+    "input": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "expected": "[ˈmamə ˈmɨlə ˈramʊ]",
+    "title": "Ручная русская МФА"
+  },
+  "seed": 42,
+  "status": "unsupported",
+  "device": "vulkan",
+  "dtype": "q8_0-f16",
+  "error": "Движок принимает текст, прямой вход МФА недоступен"
+}

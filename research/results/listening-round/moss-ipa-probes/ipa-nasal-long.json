@@ -1,0 +1,99 @@
+{
+  "case": {
+    "id": "ipa-nasal-long",
+    "mode": "ipa",
+    "input": "[ãː]",
+    "language": "ru",
+    "expected": "Долгий назализованный гласный, исходная форма с комбинируемой тильдой."
+  },
+  "seed": 42,
+  "status": "limit",
+  "error": "Достигнут предел max_new_tokens, возможен обрыв аудио",
+  "server_warning": "hit max_new_tokens (240) without an end-of-speech token",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 54,
+    "server_rss_bytes": 10422079488,
+    "server_peak_working_set_bytes": 10440204288
+  },
+  "wav": "ipa-nasal-long.wav",
+  "wav_sha256": "60e33715359123edce8a0b405acc8b66221928c187d55bad6f9bec9936b33c82",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 55.98781539999982,
+    "rtf": 2.916032052083324
+  },
+  "metrics": {
+    "samples": 921600,
+    "duration_seconds": 19.2,
+    "rms_dbfs": -21.43430827278667,
+    "peak_dbfs": -4.290570529803549,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 240.44394408976655,
+      "p10_hz": 215.01058083284707,
+      "p90_hz": 306.42093773394345,
+      "voiced_frames": 498,
+      "total_frames": 1915
+    },
+    "low_level_threshold_dbfs": -47.51125085186851,
+    "pause_duration_seconds": 13.379999999999997,
+    "pauses": [
+      {
+        "start_seconds": 0.9,
+        "end_seconds": 1.17
+      },
+      {
+        "start_seconds": 1.77,
+        "end_seconds": 1.88
+      },
+      {
+        "start_seconds": 2.4,
+        "end_seconds": 5.19
+      },
+      {
+        "start_seconds": 5.5,
+        "end_seconds": 5.66
+      },
+      {
+        "start_seconds": 6.06,
+        "end_seconds": 8.2
+      },
+      {
+        "start_seconds": 8.57,
+        "end_seconds": 8.71
+      },
+      {
+        "start_seconds": 9.11,
+        "end_seconds": 9.35
+      },
+      {
+        "start_seconds": 9.36,
+        "end_seconds": 13.87
+      },
+      {
+        "start_seconds": 14.52,
+        "end_seconds": 16.93
+      },
+      {
+        "start_seconds": 17.53,
+        "end_seconds": 17.63
+      },
+      {
+        "start_seconds": 18.05,
+        "end_seconds": 18.56
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "/ãː/",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

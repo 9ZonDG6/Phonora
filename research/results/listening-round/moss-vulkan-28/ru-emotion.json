@@ -1,0 +1,57 @@
+{
+  "case": {
+    "id": "ru-emotion",
+    "mode": "text",
+    "input": "Неужели получилось? Я так долго этого ждал!",
+    "expected": "Неуже́ли получи́лось? Я так до́лго э́того ждал!",
+    "title": "Эмоциональная реплика"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 13,
+    "server_rss_bytes": 10245132288,
+    "server_peak_working_set_bytes": 10299580416
+  },
+  "wav": "ru-emotion.wav",
+  "wav_sha256": "0edb55eddc923711cbedd62ef572eb71a543ce117a2c99fd664555a39996dcc2",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 13.052849300000162,
+    "rtf": 3.7081958238636825
+  },
+  "metrics": {
+    "samples": 168960,
+    "duration_seconds": 3.52,
+    "rms_dbfs": -19.108355970474012,
+    "peak_dbfs": -3.3304463156265216,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 212.44809215515397,
+      "p10_hz": 187.54381089945682,
+      "p90_hz": 280.87037614663757,
+      "voiced_frames": 228,
+      "total_frames": 348
+    },
+    "low_level_threshold_dbfs": -49.8370422372274,
+    "pause_duration_seconds": 0.5,
+    "pauses": [
+      {
+        "start_seconds": 1.37,
+        "end_seconds": 1.87
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "Неужели получилось? Я так долго этого ждал!",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

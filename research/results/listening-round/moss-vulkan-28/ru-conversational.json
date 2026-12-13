@@ -1,0 +1,61 @@
+{
+  "case": {
+    "id": "ru-conversational",
+    "mode": "text",
+    "input": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "title": "Разговорная речь",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4615,
+    "gpu_samples": 42,
+    "server_rss_bytes": 10227175424,
+    "server_peak_working_set_bytes": 10254635008
+  },
+  "wav": "ru-conversational.wav",
+  "wav_sha256": "f9966de69036e4b45d1676426d0b2947929a8a1331dd83c37fbec601a2b36dc8",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 42.953629399999954,
+    "rtf": 11.185840989583323
+  },
+  "metrics": {
+    "samples": 184320,
+    "duration_seconds": 3.84,
+    "rms_dbfs": -19.652022186880988,
+    "peak_dbfs": -5.6353727446674515,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 230.01677966135418,
+      "p10_hz": 179.90062718068577,
+      "p90_hz": 291.45247696404806,
+      "voiced_frames": 246,
+      "total_frames": 380
+    },
+    "low_level_threshold_dbfs": -50.466311504795264,
+    "pause_duration_seconds": 0.2599999999999998,
+    "pauses": [
+      {
+        "start_seconds": 2.02,
+        "end_seconds": 2.17
+      },
+      {
+        "start_seconds": 3.12,
+        "end_seconds": 3.23
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "Я решил вернуться туда вечером и купить хлеб к ужину.",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

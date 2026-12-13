@@ -1,0 +1,54 @@
+{
+  "case": {
+    "id": "ipa-tin",
+    "mode": "ipa",
+    "input": "[tɪn]",
+    "language": "en",
+    "expected": "Сопоставить начальный [t] с [θ] из [θɪn] при одной языковой метке."
+  },
+  "seed": 42,
+  "status": "limit",
+  "error": "Достигнут предел max_new_tokens, возможен обрыв аудио",
+  "server_warning": "hit max_new_tokens (240) without an end-of-speech token",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 54,
+    "server_rss_bytes": 10421035008,
+    "server_peak_working_set_bytes": 10437537792
+  },
+  "wav": "ipa-tin.wav",
+  "wav_sha256": "044d10d98c3787a174f68e99f480cc6286f67df1183e2c976eed0ba3d302961d",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 55.480661800000235,
+    "rtf": 2.889617802083346
+  },
+  "metrics": {
+    "samples": 921600,
+    "duration_seconds": 19.2,
+    "rms_dbfs": -28.280515868263706,
+    "peak_dbfs": -6.246708426306662,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 232.42742280766944,
+      "p10_hz": 199.84816575671334,
+      "p90_hz": 298.4776384951069,
+      "voiced_frames": 183,
+      "total_frames": 1915
+    },
+    "low_level_threshold_dbfs": -50.839187723806766,
+    "pause_duration_seconds": 0,
+    "pauses": [],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "/tɪn/",
+    "language": "en",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}

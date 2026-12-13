@@ -1,0 +1,97 @@
+{
+  "engine": "moss",
+  "reference": {
+    "file_name": "ru/female.flac",
+    "language": "ru",
+    "language_name": "Russian",
+    "gender": "female",
+    "gender_by": "source",
+    "text": "Причиной дебатов стали разногласия.",
+    "duration": 16.7,
+    "speech_duration": 15.2,
+    "sample_rate": 24000,
+    "dnsmos_ovr": 3.498,
+    "dnsmos_sig": 3.711,
+    "dnsmos_bak": 4.215,
+    "gender_prob": 0.9896,
+    "source": "fleurs_r",
+    "source_locale": "ru_ru",
+    "source_split": "test",
+    "source_id": "10015465823387918619",
+    "source_license": "cc-by-4.0",
+    "repo": "herimor/voxtream3-prompts",
+    "revision": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+    "sha256": "ca525795d3d2e26d8625f0a8a3221d15257c65a62d13e2a0eb87be0883e4a6a7",
+    "full_transcript": "Причиной дебатов стали разногласия относительно затрат на оказание материальной поддержки и восстановление зданий после урагана Катрина, который некоторые фискальные консерваторы в шутку назвали \"новоорлеанской сделкой Буша\".",
+    "prefix_samples": 68040,
+    "prefix_end_seconds": 2.835,
+    "boundary_method": "Vosk word timestamps ru-0.22, official transcript"
+  },
+  "corpus_sha256": "822747692da30d091e5367544db135f1755db0396caaf79be91958252e21e58d",
+  "adapter_sha256": "451dd96b4476fb5c181c153be9c23033d4eef762e4fc6cf11465cc5fc6d9e7ab",
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.11.9",
+    "ram_total_bytes": 17102303232,
+    "packages": {
+      "numpy": "1.26.4",
+      "soundfile": "0.14.0",
+      "requests": "2.34.2",
+      "psutil": "7.0.0",
+      "praat-parselmouth": "0.4.6"
+    },
+    "server_command": [
+      "moss-tts-server.exe",
+      "--model",
+      ".e0\\listening-weights\\ilintar--moss-tts-local-gguf\\9bfc4d52c9b2e8ee61c12384cbe606212bc743f7\\moss-tts-local-1.5-q8_0.gguf",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8772",
+      "--n-gpu-layers",
+      "28",
+      "--n-ctx",
+      "1024",
+      "--aux-cpu",
+      "--no-webui"
+    ],
+    "server_sha256": "cc40dc3ef8eafbe1de151bab6401ece1b4e2f5f3055b923c4d7fdc077e9be703",
+    "dtype": "q8_0",
+    "device": "vulkan-cpu"
+  },
+  "model": {
+    "repo": "OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5",
+    "runtime": "openmoss-ggml v0.3.0",
+    "server": {
+      "architecture": "moss_tts_local",
+      "audio_vocab_size": 1024,
+      "codec_loaded": true,
+      "codec_present": true,
+      "frame_rate_hz": 12.5,
+      "hidden_size": 2560,
+      "n_channels": 2,
+      "n_vq": 12,
+      "requests_served": 0,
+      "sampling_rate": 48000,
+      "version": "0.3.0",
+      "voice_registry": false
+    },
+    "gguf_repo": "ilintar/moss-tts-local-gguf",
+    "gguf_revision": "9bfc4d52c9b2e8ee61c12384cbe606212bc743f7",
+    "manifest_sha256": {
+      "moss-tts-local-1.5-q8_0.extras.gguf": "687fec93e8e3a2bcc4c973444cbec41f88387bd1f297678dde093324e03090e6",
+      "moss-tts-local-1.5-q8_0.gguf": "71d19fe18e443749b72cdb1ab0575797676017393d37eaef6898eb791bba4069"
+    }
+  },
+  "outcomes": {
+    "ru-conversational": "ok",
+    "ru-long-sentence": "ok",
+    "ru-question": "ok",
+    "ru-emotion": "ok",
+    "ru-stress": "ok",
+    "ru-ipa-narrow": "ok",
+    "ipa-thin": "ok"
+  },
+  "client_setup_seconds": 0.21051040000020294,
+  "server_start_to_first_info_upper_bound_seconds": 398.0219263
+}

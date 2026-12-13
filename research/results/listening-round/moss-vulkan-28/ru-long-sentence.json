@@ -1,0 +1,61 @@
+{
+  "case": {
+    "id": "ru-long-sentence",
+    "mode": "text",
+    "input": "Город спешил на работу, а мне казалось, что после дождя у него появилось немного лишнего времени.",
+    "title": "Длинное предложение",
+    "reuse_segment_from": "ru-a4"
+  },
+  "seed": 42,
+  "status": "ok",
+  "device": "vulkan-cpu",
+  "dtype": "q8_0",
+  "resources": {
+    "gpu_total_used_peak_sample_mib": 4616,
+    "gpu_samples": 22,
+    "server_rss_bytes": 10215411712,
+    "server_peak_working_set_bytes": 10299580416
+  },
+  "wav": "ru-long-sentence.wav",
+  "wav_sha256": "0958b046305e3c271f759139395592680a585366c6b5beb0b80ebb9fbec5d5a5",
+  "sample_rate": 48000,
+  "timings": {
+    "inference_seconds": 22.937967599999865,
+    "rtf": 3.25823403409089
+  },
+  "metrics": {
+    "samples": 337920,
+    "duration_seconds": 7.04,
+    "rms_dbfs": -20.765174560429504,
+    "peak_dbfs": -4.7694284210088655,
+    "samples_at_or_above_full_scale": 0,
+    "f0": {
+      "median_hz": 226.02510097998203,
+      "p10_hz": 194.79428108358053,
+      "p90_hz": 272.8623944138063,
+      "voiced_frames": 524,
+      "total_frames": 700
+    },
+    "low_level_threshold_dbfs": -51.85564711742092,
+    "pause_duration_seconds": 0.23000000000000043,
+    "pauses": [
+      {
+        "start_seconds": 1.5,
+        "end_seconds": 1.63
+      },
+      {
+        "start_seconds": 4.31,
+        "end_seconds": 4.41
+      }
+    ],
+    "channels": 2
+  },
+  "parameters": {
+    "text": "Город спешил на работу, а мне казалось, что после дождя у него появилось немного лишнего времени.",
+    "language": "ru",
+    "max_new_tokens": 240,
+    "sampling": {
+      "seed": 42
+    }
+  }
+}
